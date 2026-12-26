@@ -49,6 +49,15 @@ větve `deploy`; VPS si ho odtud stahuje sám.
 Interní poznámky k serveru (IP, cesty, Caddyfile) nejsou součástí
 repozitáře – zůstávají jen lokálně ve složce `deploy/`.
 
+## Automatické nasazení
+
+- Push do `main` → GitHub Actions (`.github/workflows/deploy.yml`) spustí
+  `npm ci` a `npm run build` a výsledek (včetně `version.txt` s SHA commitu)
+  uloží do větve `deploy`.
+- Server (VPS) si větev `deploy` sám stahuje; podle `version.txt` pozná, kdy
+  se web změnil. Na GitHubu je jen zdrojový web, žádné přístupy ani interní
+  poznámky k serveru.
+
 ## Co je jen ukázkové
 
 - Verze v textu návodů (4.5 RC R4.26, CC2 Control 1.2.37) jsou ručně opsané –
