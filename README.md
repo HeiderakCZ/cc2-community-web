@@ -1,29 +1,40 @@
-# CC2 Community – prototyp dokumentace ve Starlightu
+# CC2 Community – anglický web (Astro Starlight)
 
-Prototyp dokumentace v **Astro Starlight 0.43** (Astro 7.5). Zatím jen
-anglicky – nejdřív doděláme pořádně anglický obsah, překlady přijdou potom.
-Nejde o ostrý web – slouží k posouzení vzhledu a struktury.
+Web CC2 Community pro ELEGOO Centauri Carbon 2 (Community Firmware).
+Zatím anglicky – překlady přijdou, až bude anglický obsah hotový.
+Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2community.tech).
 
-## Co je uvnitř
+## Struktura
 
 - `astro.config.mjs` – menu, odkazy na komunitu, fonty.
-- `src/content/docs/` – anglický obsah v Markdownu: úvod + 8 stránek
-  (převedená je zatím jen „First installation“).
-- `src/components/Banner.astro` – horní lišta „Prototype“.
+- `src/content/docs/` – obsah v Markdownu:
+  - `index.md` – domovská stránka (splash s hero, tři kroky pro nováčky, karty,
+    vysvětlení rozdílu Community Firmware vs CC2 Control, odkazy na releases).
+  - `what-is-community-firmware.md` – co to je, podpora, která verze.
+  - `first-installation.md` – první instalace (4.5 RC R4.26).
+  - `updating-firmware.md` – aktualizace firmwaru i panelové updaty CC2 Control.
+  - `whats-new-4-5.md` – novinky Community 4.5 RC R4.26 a galerie CC2 Control.
+  - `guides.md` – rozcestník návodů podle úkolu.
+  - `print-management.md`, `bed-levelling-calibration.md`,
+    `canvas-filament-management.md`, `advanced-tools-integrations.md` – návody.
+  - `troubleshooting.md`, `faq.md` – když něco nefunguje.
+  - `configuration-access.md`, `cc2-assist.md` – pro pokročilé.
+- `src/components/Banner.astro` – horní lišta „Prototype“ (před spuštěním na www odebrat).
 - `src/styles/custom.css` – vzhled podle www (tmavá navy + tyrkysová), karty, světlý i tmavý režim.
-- `shots/` – screenshoty a `shot*.py` (Playwright), výsledky kontrol.
+- `public/images/` – screenshoty CC2 Control a obrázky CC2 Assist (z wiki).
 - `public/favicon.svg` – ikona.
 
-## Jazyky
+## Důležité rozdíly (nepletit!)
 
-- Web je teď **jen anglicky** (jeden jazyk na kořeni `/`).
-- Až bude anglický obsah hotový, přidá se jazyk ve Starlightu jednoduše:
-  `locales` v `astro.config.mjs`, složka `src/content/docs/<lang>/` se stejnými
-  názvy souborů a `translations` u položek menu. Chybějící překlad se zobrazí
-  anglicky s upozorněním (fallback na výchozí jazyk).
-- Hledání (Pagefind) je součástí buildu, indexuje se automaticky.
+- **Community Firmware** = kompletní firmware (základ ELEGOO + dotykový displej +
+  CC2 Control + SSH), instaluje se z USB přes Offline Update.
+  - 4.5 RC R4.26 (release candidate) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.37.
+  - 4.4.4 (nejnovější stabilní) – ELEGOO 02.01.01.13, obsahuje CC2 Control 1.2.29.
+- **CC2 Control** = webové rozhraní (`http://PRINTER-IP:8081`), není to firmware.
+  - Panelové updaty (`.cc2update`): 1.2.40 pro 4.5 RC R4.26 (ruční upload, mění jen web UI);
+    1.2.30 kumulativní pro 4.4.4 Universal 07 / 07 HU. 1.2.31 byla stažena.
 
-## Spuštění
+## Vývoj a build
 
 Potřebuje Node.js (prototyp byl stavěn s portable Node 26.15.1 LTS).
 
@@ -34,29 +45,17 @@ npm run build    # statický výstup do dist/ (včetně indexu hledání)
 npm run preview  # náhled buildu
 ```
 
-Statický `dist/` lze hotový nahrát na GitHub Pages, Cloudflare Pages nebo
-jakýkoli hosting; build může běžet i v GitHub Actions bez lokálního Node.
-
-## Zveřejnění
-
-Web se staví v GitHub Actions při pushi do `main` a výsledek se ukládá do
-větve `deploy`; VPS si ho odtud stahuje sám.
-
-Interní poznámky k serveru (IP, cesty, Caddyfile) nejsou součástí
-repozitáře – zůstávají jen lokálně ve složce `deploy/`.
-
 ## Automatické nasazení
 
 - Push do `main` → GitHub Actions (`.github/workflows/deploy.yml`) spustí
   `npm ci` a `npm run build` a výsledek (včetně `version.txt` s SHA commitu)
   uloží do větve `deploy`.
-- Server (VPS) si větev `deploy` sám stahuje; podle `version.txt` pozná, kdy
-  se web změnil. Na GitHubu je jen zdrojový web, žádné přístupy ani interní
-  poznámky k serveru.
+- Server (VPS) si větev `deploy` sám stahuje (kontejner `cc2-docs-deployer`).
+  Na GitHubu je jen zdrojový web, žádné přístupy ani interní poznámky k serveru
+  (ty zůstávají lokálně ve složce `deploy/`, která není v gitu).
 
-## Co je jen ukázkové
+## Před spuštěním na www.cc2community.tech
 
-- Verze v textu návodů (4.5 RC R4.26, CC2 Control 1.2.37) jsou ručně opsané –
-  na aktuální vydání se odkazuje přímo na GitHubu.
-- „asi 15 minut“ a texty placeholderů (`Prototype`).
-- Ostatní stránky kromě úvodu a První instalace jsou zatím placeholder z anglické wiki.
+- Odebrat lištu „Prototype“ (`src/components/Banner.astro` + `components` v configu).
+- Odebrat `<meta name="robots" content="noindex, nofollow">` v `astro.config.mjs`.
+- Přepnout cílovou složku deployeru a Caddyfile na hlavní doménu (viz `deploy/NAVOD.md`).

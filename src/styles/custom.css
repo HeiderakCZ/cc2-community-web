@@ -210,3 +210,343 @@
 :root[data-theme='light'] .cc2-card-cta {
   color: #0a6f67;
 }
+
+/* ======================================================================
+   Domovská stránka (splash) – jen na /, používají se i na /guides/
+   ====================================================================== */
+@media (min-width: 50rem) {
+  .hero {
+    padding-block: clamp(2rem, 4vw, 4.25rem) clamp(1.25rem, 2.5vw, 2.25rem);
+  }
+}
+
+.cc2-hero-shot {
+  margin: 0;
+  width: 100%;
+}
+
+.cc2-hero-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--sl-color-hairline-light);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.cc2-hero-shot figcaption {
+  margin-top: 0.55rem;
+  text-align: center;
+  font-size: 0.74rem;
+  color: var(--sl-color-gray-3);
+}
+
+:root[data-theme='light'] .cc2-hero-shot img {
+  border-color: #cfe0dd;
+  box-shadow: 0 18px 45px rgba(16, 35, 33, 0.16);
+}
+
+/* Tři kroky pro nováčky */
+.cc2-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+  margin: 1.2rem 0 2.2rem;
+}
+
+.cc2-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.15rem 1.25rem 1.1rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 14px;
+  background: var(--cc2-panel);
+  color: var(--sl-color-white);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.cc2-step:hover {
+  border-color: var(--cc2-teal);
+  transform: translateY(-2px);
+}
+
+.cc2-step:focus-visible {
+  outline: 2px solid var(--cc2-teal);
+  outline-offset: 2px;
+}
+
+.cc2-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: rgba(49, 214, 193, 0.14);
+  color: var(--cc2-teal);
+  font-weight: 800;
+  font-size: 1rem;
+  border: 1px solid rgba(49, 214, 193, 0.45);
+}
+
+.cc2-step strong {
+  margin-top: 0.25rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+
+.cc2-step-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--sl-color-gray-3);
+}
+
+.cc2-step-link {
+  margin-top: auto;
+  padding-top: 0.7rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cc2-teal);
+}
+
+/* Dva panely: Community Firmware vs CC2 Control */
+.cc2-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 0.9rem;
+  margin: 1.2rem 0 2.2rem;
+}
+
+.cc2-panel {
+  padding: 1.25rem 1.35rem 1.15rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-top: 2px solid var(--cc2-teal-dark);
+  border-radius: 14px;
+  background: var(--cc2-panel);
+}
+
+.cc2-panel--ui {
+  border-top-color: #d9a441;
+}
+
+.cc2-panel h3 {
+  margin: 0.6rem 0 0.45rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+
+.cc2-panel p {
+  margin: 0.5rem 0;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  color: var(--sl-color-gray-2);
+}
+
+.cc2-panel ul {
+  margin: 0.5rem 0 0.65rem;
+  padding-left: 1.15rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--sl-color-gray-2);
+}
+
+.cc2-panel li {
+  margin: 0.3rem 0;
+}
+
+.cc2-panel li::marker {
+  color: var(--cc2-teal-dark);
+}
+
+.cc2-panel code {
+  font-size: 0.82rem;
+}
+
+.cc2-kind {
+  display: inline-block;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(49, 214, 193, 0.15);
+  color: var(--cc2-teal);
+  border: 1px solid rgba(49, 214, 193, 0.45);
+}
+
+.cc2-kind--ui {
+  background: rgba(217, 164, 65, 0.14);
+  color: #f0c56a;
+  border-color: rgba(217, 164, 65, 0.5);
+}
+
+.cc2-panel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin-top: 0.85rem !important;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cc2-panel-links a {
+  color: var(--cc2-teal);
+  text-decoration: none;
+}
+
+.cc2-panel-links a:hover {
+  text-decoration: underline;
+}
+
+/* Řada štítků s odkazy */
+.cc2-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 2rem;
+}
+
+.cc2-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 999px;
+  background: var(--cc2-panel);
+  color: var(--sl-color-gray-2);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.cc2-links a:hover {
+  border-color: var(--cc2-teal);
+  color: var(--cc2-teal);
+}
+
+/* Komunita */
+.cc2-community {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.8rem;
+  margin: 1.1rem 0 1.2rem;
+}
+
+.cc2-community-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 12px;
+  background: var(--cc2-panel);
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.cc2-community-item strong {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+
+.cc2-community-item span {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--sl-color-gray-3);
+}
+
+.cc2-community-item:hover {
+  border-color: var(--cc2-teal);
+}
+
+.cc2-community-item:hover strong {
+  color: var(--cc2-teal);
+}
+
+.cc2-footnote {
+  margin-top: 1.4rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--sl-color-gray-3);
+}
+
+.cc2-footnote a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Světlý režim pro domovskou stránku */
+:root[data-theme='light'] .cc2-step,
+:root[data-theme='light'] .cc2-links a,
+:root[data-theme='light'] .cc2-community-item {
+  background: #ffffff;
+  border-color: #d6e2e0;
+}
+
+:root[data-theme='light'] .cc2-panel {
+  background: #ffffff;
+  border-color: #d6e2e0;
+  border-top-color: #0b8f84;
+}
+
+:root[data-theme='light'] .cc2-panel--ui {
+  border-top-color: #c58a1a;
+}
+
+:root[data-theme='light'] .cc2-step strong,
+:root[data-theme='light'] .cc2-panel h3,
+:root[data-theme='light'] .cc2-community-item strong {
+  color: #102321;
+}
+
+:root[data-theme='light'] .cc2-step-text,
+:root[data-theme='light'] .cc2-community-item span {
+  color: #4c5f5e;
+}
+
+:root[data-theme='light'] .cc2-panel p,
+:root[data-theme='light'] .cc2-panel ul,
+:root[data-theme='light'] .cc2-links a {
+  color: #33494a;
+}
+
+:root[data-theme='light'] .cc2-step-link,
+:root[data-theme='light'] .cc2-panel-links a {
+  color: #0a6f67;
+}
+
+:root[data-theme='light'] .cc2-step-num {
+  background: #d9f3ef;
+  border-color: #7fcfc4;
+  color: #0b8f84;
+}
+
+:root[data-theme='light'] .cc2-kind {
+  background: #d9f3ef;
+  border-color: #7fcfc4;
+  color: #0a5c56;
+}
+
+:root[data-theme='light'] .cc2-kind--ui {
+  background: #fbeed2;
+  border-color: #e3c07a;
+  color: #7a5410;
+}
+
+:root[data-theme='light'] .cc2-step:hover,
+:root[data-theme='light'] .cc2-links a:hover,
+:root[data-theme='light'] .cc2-community-item:hover {
+  border-color: #0b8f84;
+}
+
+:root[data-theme='light'] .cc2-links a:hover,
+:root[data-theme='light'] .cc2-community-item:hover strong {
+  color: #0a6f67;
+}
