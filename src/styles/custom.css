@@ -1,0 +1,212 @@
+/* CC2 Community – vzhled podle www.cc2community.tech (tmavá navy + tyrkysová) */
+
+:root {
+  --sl-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --cc2-teal: #31d6c1;
+  --cc2-teal-soft: #78e8d5;
+  --cc2-teal-dark: #0eaa9d;
+  --cc2-bg: #080e14;
+  --cc2-panel: #101923;
+  --cc2-line: #263541;
+  --cc2-muted: #9aabba;
+}
+
+/* ---------- Tmavý režim (výchozí) ---------- */
+:root[data-theme='dark'] {
+  --sl-color-accent-low: #0c3a39;
+  --sl-color-accent: #0eaa9d;
+  --sl-color-accent-high: #78e8d5;
+
+  --sl-color-white: #f2f8fc;
+  --sl-color-gray-1: #e4eff6;
+  --sl-color-gray-2: #cddbe4;
+  --sl-color-gray-3: #9aabba;
+  --sl-color-gray-4: #5b6f80;
+  --sl-color-gray-5: #263541;
+  --sl-color-gray-6: #101923;
+  --sl-color-gray-7: #0d171f;
+  --sl-color-black: #080e14;
+
+  --sl-color-bg: #080e14;
+  --sl-color-bg-nav: rgba(8, 14, 20, 0.96);
+  --sl-color-bg-sidebar: #0a121a;
+  --sl-color-bg-inline-code: #101923;
+  --sl-color-hairline-light: #263541;
+  --sl-color-hairline: #1a2732;
+  --sl-color-hairline-shade: #080e14;
+}
+
+/* ---------- Světlý režim ---------- */
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d9f3ef;
+  --sl-color-accent: #0b8f84;
+  --sl-color-accent-high: #0a5c56;
+
+  --sl-color-bg: #f6faf9;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #eef6f4;
+  --sl-color-hairline-light: #d6e2e0;
+  --sl-color-hairline: #e0ebe9;
+  --sl-color-text: #1c2b2a;
+  --sl-color-text-accent: #0a6f67;
+}
+
+/* Poznámka („note“) v barvách projektu místo výchozí modré/fialové */
+:root[data-theme='dark'] .starlight-aside--note {
+  --sl-color-asides-text-accent: var(--cc2-teal-soft);
+  --sl-color-asides-border: var(--cc2-teal-dark);
+  background-color: rgba(49, 214, 193, 0.08);
+}
+
+:root[data-theme='light'] .starlight-aside--note {
+  --sl-color-asides-text-accent: #0a5c56;
+  --sl-color-asides-border: #0b8f84;
+  background-color: rgba(14, 170, 157, 0.08);
+}
+
+/* ---------- Lišta „Prototyp“ nahoře na každé stránce ---------- */
+.cc2-proto-banner {
+  padding: 0.45rem 1rem;
+  text-align: center;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: #102d2c;
+  color: #78e8d5;
+  border-bottom: 1px solid #1f4a46;
+}
+
+:root[data-theme='light'] .cc2-proto-banner {
+  background: #d9f3ef;
+  color: #0a5c56;
+  border-bottom-color: #b5e3dc;
+}
+
+/* ---------- Hlavička stránky s metadaty návodu ---------- */
+.cc2-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.65rem;
+  margin: 0 0 1.6rem;
+  padding: 0;
+}
+
+.cc2-meta > div {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--cc2-teal) 6%, transparent);
+}
+
+.cc2-meta dt {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sl-color-gray-3);
+}
+
+.cc2-meta dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+/* ---------- Karty s cestami na úvodní stránce ---------- */
+.cc2-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+  margin: 1.4rem 0 1.8rem;
+}
+
+.cc2-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.15rem 1.25rem 1.2rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 14px;
+  background: var(--cc2-panel);
+  color: var(--sl-color-white);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.cc2-card:hover {
+  border-color: var(--cc2-teal);
+  transform: translateY(-2px);
+}
+
+.cc2-card:focus-visible {
+  outline: 2px solid var(--cc2-teal);
+  outline-offset: 2px;
+}
+
+.cc2-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 10px;
+  background: rgba(49, 214, 193, 0.12);
+  color: var(--cc2-teal);
+}
+
+.cc2-card-icon svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.cc2-card strong {
+  margin: 0.7rem 0 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--sl-color-white);
+}
+
+.cc2-card-text {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--sl-color-gray-3);
+}
+
+.cc2-card-cta {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cc2-teal);
+}
+
+.cc2-card-cta + .cc2-card-cta {
+  margin-top: 0.35rem;
+}
+
+/* Světlý režim – karty bílé, texty tmavé */
+:root[data-theme='light'] .cc2-card {
+  background: #ffffff;
+  color: var(--sl-color-text);
+  border-color: #d6e2e0;
+}
+
+:root[data-theme='light'] .cc2-card strong {
+  color: #102321;
+}
+
+:root[data-theme='light'] .cc2-card-text {
+  color: #4c5f5e;
+}
+
+:root[data-theme='light'] .cc2-card-icon {
+  background: #d9f3ef;
+  color: #0b8f84;
+}
+
+:root[data-theme='light'] .cc2-card-cta {
+  color: #0a6f67;
+}
