@@ -1,30 +1,26 @@
 # CC2 Community – prototyp dokumentace ve Starlightu
 
-Druhý prototyp, tentokrát s **Astro Starlight 0.43** (Astro 7.5), který umí
-vícejazyčnost nativně. Nejde o ostrý web – slouží k posouzení vzhledu,
-struktury a chování překladů.
+Prototyp dokumentace v **Astro Starlight 0.43** (Astro 7.5). Zatím jen
+anglicky – nejdřív doděláme pořádně anglický obsah, překlady přijdou potom.
+Nejde o ostrý web – slouží k posouzení vzhledu a struktury.
 
 ## Co je uvnitř
 
-- `astro.config.mjs` – jazyky, menu (se překlady položek), odkazy na komunitu, fonty.
-- `src/content/docs/` – obsah v Markdownu:
-  - **kořen = angličtina** (`/`): 9 stránek (úvod + 8), převedená „First installation“.
-  - `cs/` – 2 přeložené stránky (úvod + „První instalace“), zbytek padá na angličtinu.
-  - `de/` – 1 přeložená stránka (úvod), zbytek padá na angličtinu.
-  - `pl/`, `es/`, `pt-BR/` – zatím bez souborů, vše se zobrazí anglicky (fallback).
+- `astro.config.mjs` – menu, odkazy na komunitu, fonty.
+- `src/content/docs/` – anglický obsah v Markdownu: úvod + 8 stránek
+  (převedená je zatím jen „First installation“).
+- `src/components/Banner.astro` – horní lišta „Prototype“.
 - `src/styles/custom.css` – vzhled podle www (tmavá navy + tyrkysová), karty, světlý i tmavý režim.
-- `shots/` – screenshoty a `shoot.py` (Playwright), `info.json` s výsledky kontrol.
+- `shots/` – screenshoty a `shot*.py` (Playwright), výsledky kontrol.
 - `public/favicon.svg` – ikona.
 
-## Jak funguje vícejazyčnost
+## Jazyky
 
-- Jazyk = složka se **stejným názvem souboru** ve všech jazycích, např.
-  `first-installation.md` a `cs/first-installation.md`.
-- Chybí překlad? Starlight automaticky zobrazí výchozí jazyk (angličtinu)
-  a nad obsahem vypíše upozornění v daném jazyce.
-- Přepínač jazyků a UI popisky (hledání, obsah, menu) jsou vestavěné
-  (čeština, němčina, polština, španělština, portugalština).
-- Přidání dalšího jazyka = řádek v `locales` + složka v `src/content/docs/`.
+- Web je teď **jen anglicky** (jeden jazyk na kořeni `/`).
+- Až bude anglický obsah hotový, přidá se jazyk ve Starlightu jednoduše:
+  `locales` v `astro.config.mjs`, složka `src/content/docs/<lang>/` se stejnými
+  názvy souborů a `translations` u položek menu. Chybějící překlad se zobrazí
+  anglicky s upozorněním (fallback na výchozí jazyk).
 - Hledání (Pagefind) je součástí buildu, indexuje se automaticky.
 
 ## Spuštění
@@ -63,4 +59,4 @@ repozitáře – zůstávají jen lokálně ve složce `deploy/`.
 - Verze v textu návodů (4.5 RC R4.26, CC2 Control 1.2.37) jsou ručně opsané –
   na aktuální vydání se odkazuje přímo na GitHubu.
 - „asi 15 minut“ a texty placeholderů (`Prototype`).
-- Němčina, polština, španělština a portugalština nejsou přeložené (jen fallback).
+- Ostatní stránky kromě úvodu a První instalace jsou zatím placeholder z anglické wiki.
