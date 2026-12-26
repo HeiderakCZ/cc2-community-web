@@ -34,9 +34,9 @@ Always use the package and instructions intended for your current installation.
 
 No. Update packages have specific compatibility requirements.
 
-For example, the published CC2 Control 1.2.30 signed update targets recognised Community Firmware 4.4.4 Universal 07 and 07 HU installations. It is not a direct update path for an arbitrary stock or modified installation, or for Community 4.4.3.
+The latest panel-only update is CC2 Control 1.2.40 for Community 4.5 RC R4.26; the first update is a manual upload, so check the release notes before installing.
 
-The newest panel-only update is CC2 Control 1.2.40 for Community 4.5 RC R4.26; the first update is a manual upload, so check the release notes before installing.
+For example, the published CC2 Control 1.2.30 signed update targets recognised Community Firmware 4.4.4 Universal 07 and 07 HU installations. It is not a direct update path for an arbitrary stock or modified installation, or for Community 4.4.3.
 
 Check the release notes and update guide before installing.
 

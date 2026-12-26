@@ -3,7 +3,7 @@ title: Updating firmware
 description: How to update an existing CC2 Community Firmware installation to Community 4.5 RC R4.26, install CC2 Control panel updates and use the optional Community 4.5 extras.
 ---
 
-This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest stable firmware is **Community 4.4.4** (ELEGOO `02.01.01.13`, includes CC2 Control 1.2.29), while this page details the current **Community 4.5 RC R4.26** update.
+This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest release is **Community 4.5 RC R4.26** (ELEGOO `02.02.00.03` with SSH, includes CC2 Control 1.2.37); the previous release is **Community 4.4.4** (ELEGOO `02.01.01.13`, includes CC2 Control 1.2.29). This page details updating to 4.5 RC R4.26 and the CC2 Control panel updates.
 
 There are two different types of updates:
 
@@ -33,7 +33,7 @@ The current release is:
 - [What's new in Community 4.5](/whats-new-4-5/)
 - [Installation guide – INSTALL_COMBO](https://github.com/Neme77/centauri-carbon-2-community/blob/main/docs/INSTALL_COMBO.md)
 
-:::caution[Release candidate for Carbon models only]
+:::caution[Carbon models only]
 Centauri 2 and Centauri 2 L **without** Carbon are excluded.
 :::
 

@@ -84,8 +84,8 @@ hero:
     <h3>Community Firmware</h3>
     <p>The complete printer package: ELEGOO base firmware, the Community touchscreen, <strong>CC2 Control</strong> and SSH. Installed from a USB drive with <strong>Offline Update</strong>.</p>
     <ul>
-      <li><strong>Release candidate:</strong> Community 4.5 RC R4.26 – includes CC2 Control 1.2.37 on ELEGOO 02.02.00.03</li>
-      <li><strong>Latest stable:</strong> Community 4.4.4 – includes CC2 Control 1.2.29</li>
+      <li><strong>Latest release:</strong> Community 4.5 RC R4.26 – includes CC2 Control 1.2.37 on ELEGOO 02.02.00.03</li>
+      <li><strong>Previous release:</strong> Community 4.4.4 – includes CC2 Control 1.2.29</li>
     </ul>
     <p class="cc2-panel-links"><a href="/first-installation/">First installation →</a> <a href="/updating-firmware/">Updating firmware →</a></p>
   </div>
@@ -95,7 +95,7 @@ hero:
     <p>The local web interface of the printer, open in any browser at <code>http://PRINTER-IP:8081</code> – dashboard, camera, print queue, calibration, filament and settings.</p>
     <ul>
       <li><strong>Panel-only updates</strong> change just this web interface – not the firmware, touchscreen, Canvas firmware or saved calibrations.</li>
-      <li><strong>Newest panel update:</strong> CC2 Control 1.2.40 for 4.5 RC R4.26 (manual upload)</li>
+      <li><strong>Latest CC2 Control:</strong> 1.2.40 for 4.5 RC R4.26 (manual upload)</li>
     </ul>
     <p class="cc2-panel-links"><a href="/updating-firmware/#2-cc2-control-updates">How Control updates work →</a> <a href="/whats-new-4-5/">What's new in 4.5 →</a></p>
   </div>
@@ -103,10 +103,10 @@ hero:
 
 ## Latest releases
 
-- **Community Firmware 4.5 RC R4.26** – release candidate for Carbon models; includes CC2 Control 1.2.37 on ELEGOO 02.02.00.03. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-R4.26-RC) · [What's new](/whats-new-4-5/)
-- **Community Firmware 4.4.4** – latest stable release; includes CC2 Control 1.2.29. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.4.4)
-- **CC2 Control 1.2.40** – panel-only update for 4.5 RC R4.26; manual upload, changes only the web interface. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.40-R4.26)
-- **CC2 Control 1.2.30** – cumulative panel update for 4.4.4 Universal 07 and 07 HU. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.30-V4.4.4-Universal)
+- **Community Firmware 4.5 RC R4.26** – latest release for Carbon models; includes CC2 Control 1.2.37 on ELEGOO 02.02.00.03. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-R4.26-RC) · [What's new](/whats-new-4-5/)
+- **Community Firmware 4.4.4** – previous release; includes CC2 Control 1.2.29. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.4.4)
+- **CC2 Control 1.2.40** – latest panel-only update for 4.5 RC R4.26; manual upload, changes only the web interface. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.40-R4.26)
+- **CC2 Control 1.2.30** – previous cumulative panel update for 4.4.4 Universal 07 and 07 HU. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.30-V4.4.4-Universal)
 
 All packages, checksums and release notes are on [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Always read the release notes for compatibility before installing. Optional extras – the semi-original display kit, CC2 Assist 7.4.16 RC5 and Clean C2.1 with SSH – are described on the [Updating firmware](/updating-firmware/) page.
 

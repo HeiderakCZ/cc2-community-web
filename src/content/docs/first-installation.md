@@ -18,7 +18,7 @@ The unified Combo package is based on ELEGOO firmware **02.02.00.03** with **SSH
 This guide covers a **first installation from original ELEGOO firmware**. If Community firmware is already installed, follow the [Updating firmware](../updating-firmware/) guide instead.
 :::
 
-:::note[Release candidate for Carbon models only]
+:::note[Carbon models only]
 Centauri 2 and Centauri 2 L **without** the Carbon label are excluded.
 :::
 

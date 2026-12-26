@@ -12,11 +12,11 @@ One firmware download for both Centauri Carbon 2 models: the unified **Combo** c
 | **Centauri Carbon 2** · classic | Community touchscreen and CC2 Control. The semi-original style is optional. |
 | **Centauri Carbon 2 L** · ST7102 | Original ELEGOO touchscreen and driver with the same CC2 Control in your browser. |
 
-:::note[Release candidate vs stable]
-This page describes Community Firmware 4.5 RC R4.26 (includes CC2 Control 1.2.37, base ELEGOO 02.02.00.03). The latest stable firmware is Community 4.4.4 (includes CC2 Control 1.2.29).
+:::note[Latest release]
+This page describes the latest Community Firmware release, 4.5 RC R4.26 (includes CC2 Control 1.2.37, base ELEGOO 02.02.00.03). The previous release is Community 4.4.4 (includes CC2 Control 1.2.29).
 :::
 
-:::caution[Release candidate for Carbon models only]
+:::caution[Carbon models only]
 Centauri 2 and Centauri 2 L without Carbon are excluded. A normal update needs only a USB drive and **Offline Update**; the browser's **Panel Update** accepts panel packages only.
 :::
 
@@ -167,7 +167,7 @@ Real printer screenshots (Swamp theme). Click a picture for the full view.
 5. Open `http://PRINTER-IP:8081` and check version **1.2.37**, live telemetry, temperatures, network, calibration and Canvas. If temperatures are missing, Canvas keeps flashing or Control stays pending, do not print, heat or retry — keep the messages and reports.
 
 :::note[CC2 Control 1.2.40 panel update]
-The package above includes CC2 Control **1.2.37**. After installing Community Firmware 4.5 RC R4.26, a newer **panel-only** update, **CC2 Control 1.2.40**, is available as a manual upload in **CC2 Control → Settings → Updates**; choose the file for your model (classic CC2 or CC2L). A CC2 Control panel update changes only the web interface — the printer firmware, touchscreen, Canvas firmware and saved calibrations stay as they are. It is not a firmware update and is not required for the printer to work. Details: [Updating firmware](/updating-firmware/).
+The package above includes CC2 Control **1.2.37**. After installing Community Firmware 4.5 RC R4.26, the latest **panel-only** update, **CC2 Control 1.2.40**, is available as a manual upload in **CC2 Control → Settings → Updates**; choose the file for your model (classic CC2 or CC2L). A CC2 Control panel update changes only the web interface — the printer firmware, touchscreen, Canvas firmware and saved calibrations stay as they are. It is not a firmware update and is not required for the printer to work. Details: [Updating firmware](/updating-firmware/).
 :::
 
 :::note[Semi-original display (optional, classic CC2 only)]
@@ -186,9 +186,9 @@ Full details: [Updating firmware](/updating-firmware/) · [First installation](/
 
 ---
 
-## Release-candidate notes
+## Release notes
 
-- This is a release candidate for Carbon models only. The CC2L L9 image is verified offline; hardware confirmation on this revision is pending.
+- For Carbon models only. The CC2L L9 image is verified offline; hardware confirmation on this revision is pending.
 - The semi-original display kit's files were checked on a PC; hardware validation of this exact R4.26 kit is pending.
 - The base is ELEGOO 02.02.00.03 with SSH. Clean C2.1 is for classic CC2 only; the CC2L and non-Carbon models are excluded.
 - Features and controls depend on the printer, accessories and current printer state. The presence of an integration does not mean every accessory or combination has been physically qualified.

@@ -49,7 +49,7 @@ Community Firmware is made for these printers:
 - **ELEGOO Centauri Carbon 2** (classic CC2)
 - **ELEGOO Centauri Carbon 2 L** (ST7102 display)
 
-The current Community 4.5 release candidate is for **Carbon models only**. Centauri 2 and Centauri 2 L printers **without** the Carbon label are excluded. For any other printer, check the release notes before downloading anything.
+The current Community 4.5 release is for **Carbon models only**. Centauri 2 and Centauri 2 L printers **without** the Carbon label are excluded. For any other printer, check the release notes before downloading anything.
 
 ## Which version should I install?
 
@@ -57,15 +57,15 @@ All downloads are published on [GitHub Releases](https://github.com/Neme77/centa
 
 | Release | ELEGOO base | CC2 Control included | Notes |
 | --- | --- | --- | --- |
-| **Community 4.5 RC R4.26** – current release candidate | `02.02.00.03` with SSH | 1.2.37 | One unified Combo for classic CC2 and CC2L |
-| **Community 4.4.4** – latest stable | `02.01.01.13` | 1.2.29 | Stable release |
+| **Community 4.5 RC R4.26** – latest release | `02.02.00.03` with SSH | 1.2.37 | One unified Combo for classic CC2 and CC2L |
+| **Community 4.4.4** – previous release | `02.01.01.13` | 1.2.29 | Previous release |
 
-- **New to Community Firmware?** Follow [First installation](/first-installation/) to install Community 4.5 RC R4.26, or choose the stable Community 4.4.4 release.
+- **New to Community Firmware?** Follow [First installation](/first-installation/) to install Community 4.5 RC R4.26, or choose the Community 4.4.4 release.
 - **Already running Community Firmware?** Follow [Updating firmware](/updating-firmware/), which checks your model and upgrade path first.
-- **Only want a newer web interface?** Where offered, a signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates**. It changes only the web panel and must match your installed Community Firmware version.
+- **Only want a newer web interface?** Where offered, a signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates**. The latest panel update is **CC2 Control 1.2.40** for Community 4.5 RC R4.26 (manual upload). It changes only the web panel and must match your installed Community Firmware version.
 
-:::caution[Release candidate]
-Community 4.5 RC R4.26 is a release candidate. Read the release notes and [What's new in Community 4.5](/whats-new-4-5/) before installing. Optional extras such as the semi-original display kit are only for the classic CC2.
+:::note[Latest release]
+Community 4.5 RC R4.26 is the latest Community Firmware release. Read the release notes and [What's new in Community 4.5](/whats-new-4-5/) before installing. Optional extras such as the semi-original display kit are only for the classic CC2.
 :::
 
 ## Before you install
@@ -73,7 +73,7 @@ Community 4.5 RC R4.26 is a release candidate. Read the release notes and [What'
 - **This is an independent community project.** It is not an official ELEGOO release, and you install it at your own responsibility. Recovery tools can help with software problems but do not repair hardware faults.
 - **Back up first.** Keep copies of your network settings, calibration, meshes, profiles, a CC2 Control export, the RFID journal and any original backups you already have. A CC2 Control export covers only its own application data.
 - **Read the guide for your situation.** Use [First installation](/first-installation/) if you are coming from original ELEGOO firmware, or [Updating firmware](/updating-firmware/) if Community Firmware is already installed.
-- **Check the compatibility notes.** Update packages are tied to specific Community Firmware versions. For example, the CC2 Control 1.2.30 panel update targets Community 4.4.4 Universal 07 and 07 HU, not an older 4.4.3 base.
+- **Check the compatibility notes.** Update packages are tied to specific Community Firmware versions. For example, the CC2 Control 1.2.40 panel update targets Community 4.5 RC R4.26, and CC2 Control 1.2.30 targets Community 4.4.4 Universal 07 and 07 HU – not an older 4.4.3 base.
 
 ## Next steps
 
