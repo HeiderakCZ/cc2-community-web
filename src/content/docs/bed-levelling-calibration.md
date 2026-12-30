@@ -266,7 +266,14 @@ The available calibration controls and their exact workflow depend on the instal
 - **Longer bed PID tuning** – bed PID tuning waits up to 30 minutes for the printer to finish; saving PID values remains a separate, explicit action.
 - **Firmware versions** – **Settings → About** now lists the firmware versions the printer reports (base firmware, MCU and other parts) next to the Community version.
 
-See [Community 4.5 – what's new](/whats-new-4-5/) for the full release overview.
+### New in the Stable Edition and Revision 2
+
+- **Calibrations hub** – **Calibrations** brings together Input Shaper, hotend and bed PID, load cell tools and Rotation Distance. Use **Home All** right on the Input Shaper card, then confirm calibration separately; dashboard shortcuts still open the relevant tool.
+- **Themes and printing** – optionally preselect bed calibration for every print. Compatible jobs use the adaptive mesh; other jobs replace the mesh saved for that side with a full 11 × 11 grid.
+- **Build plates & nozzles reset** – backed-up reset of the plate library and separate resets for selected native calibrations with conditional undo. Recalibrate the affected groups before printing.
+- **Native calibration permissions** – a separate confirmation and backup is offered before repairing supported file permissions; reset only the groups you need and recalibrate before printing.
+
+See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related documentation
 

@@ -21,6 +21,10 @@ The project is maintained by Neme77 with contributions and testing from the comm
 
 It builds on the original ELEGOO software platform rather than replacing the entire printer software stack. The project adds community-developed components while retaining important original printer services and functionality.
 
+### Which Community Firmware release should I install?
+
+The latest release is **Community 4.5 Stable Edition Revision 2** with **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH, delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). The previous release is Community 4.5 Stable Edition 1.2.46 (CC2 Control 1.2.46). Both are full firmware packages installed from a USB drive through Offline Update – see [First installation](/first-installation/). Older releases such as Community 4.5 RC R4.26 and Community 4.4.4 remain on GitHub.
+
 ### Is firmware installation the same as a CC2 Control update?
 
 No. They are separate update procedures.
@@ -34,9 +38,9 @@ Always use the package and instructions intended for your current installation.
 
 No. Update packages have specific compatibility requirements.
 
-The latest panel-only update is CC2 Control 1.2.40 for Community 4.5 RC R4.26; the first update is a manual upload, so check the release notes before installing.
+The latest full release is **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47). The full Combo can be installed directly over Community 4.5 RC R4.26 and Stable 1.2.45 / 1.2.46 on either model; check the release notes and update guide for other bases.
 
-For example, the published CC2 Control 1.2.30 signed update targets recognised Community Firmware 4.4.4 Universal 07 and 07 HU installations. It is not a direct update path for an arbitrary stock or modified installation, or for Community 4.4.3.
+Panel-only CC2 Control updates are tied to specific firmware bases. For example, CC2 Control 1.2.40 was a panel-only update for Community 4.5 RC R4.26 (from its original Control 1.2.37), and CC2 Control 1.2.30 targets recognised Community Firmware 4.4.4 Universal 07 and 07 HU installations – it is not a direct update path for an arbitrary stock or modified installation, or for Community 4.4.3.
 
 Check the release notes and update guide before installing.
 
@@ -45,7 +49,7 @@ Check the release notes and update guide before installing.
 
 ### Do I need to reinstall the complete firmware to update CC2 Control?
 
-Not necessarily. A separate signed CC2 Control update is available for supported installations. Follow the dedicated update instructions instead of reinstalling the complete firmware unnecessarily.
+Not necessarily. Where a release offers a signed panel-only CC2 Control update (`.cc2update`) for your firmware base, it is installed from CC2 Control → Settings → Updates without replacing the complete firmware – the update bell in CC2 Control announces compatible releases. The latest CC2 Control (1.2.47) is included in Community 4.5 Stable Edition Revision 2, so no separate update is needed after installing that Combo. Follow the dedicated update instructions and the package compatibility notes.
 
 ## CC2 Control & network access
 
@@ -78,6 +82,10 @@ The standard CC2 Control interface is intended for local network access. Remote 
 :::caution[Keep the printer on your local network]
 Do not expose the printer's web interface or SSH service directly to the public internet.
 :::
+
+### Can I protect CC2 Control with a password?
+
+Yes. CC2 Control offers optional password protection for the panel over HTTPS. Configure the certificate before enabling protection. This setting is independent of SSH and does not replace a secure remote-access solution.
 
 ## Printing & print queue
 

@@ -240,7 +240,13 @@ If the camera stream freezes, use the documented camera diagnostic procedure bef
 - **Timelapse** – both classic display styles signal the end of a recorded print; Control checks the reported video path and size and rejects incomplete downloads.
 - **Local read-only print events** – print events with bounded replay and explicit gaps for clients such as Home Assistant.
 
-See [Community 4.5 – what's new](/whats-new-4-5/) for the full release overview.
+### New in the Stable Edition and Revision 2
+
+- **Home Assistant · MQTT Discovery** – adds read-only sensors for printer state and print progress (plus nozzle and bed temperatures) when enabled under **Settings → Integrations → Home Assistant**.
+- **OctoEverywhere** – opens CC2 Control through **Connect**; see [Advanced tools & integrations](/advanced-tools-integrations/) for the required `frontend_port = 8081` setting.
+- **Remember LAN code** – saves the verified LAN code in the browser.
+
+See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related documentation
 

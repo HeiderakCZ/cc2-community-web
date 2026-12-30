@@ -109,6 +109,13 @@ The SSH password and the printer LAN access code are two different credentials.
 
 SSH is not required for normal CC2 Control browser access or initial LAN configuration. Only execute commands that you understand and that are relevant to the specific maintenance procedure.
 
+## Optional panel protection and trusted host names
+
+- **Panel access** – CC2 Control offers optional password protection of the panel over HTTPS. Configure the certificate before enabling protection. This setting is independent of SSH and does not replace a secure remote-access solution.
+- **Remember LAN code** – saves the LAN code in the browser after the printer verifies it. When panel protection is enabled, sign in first.
+- **Trusted host names** – **Settings → Connections** allows up to eight names for this printer (for example a hostname you use to reach it). DNS, the display name and the HTTPS certificate remain separate settings.
+- **LAN Only uploads** – Community 4.5 Stable Edition includes the fix for the ElegooSlicer upload error 408 with LAN Only enabled, on both CC2 and CC2L.
+
 ## Connection verification
 
 After the initial setup, the interface should report **Printer connected** and display printer information. If it does not, work through the checklist below before resetting anything.

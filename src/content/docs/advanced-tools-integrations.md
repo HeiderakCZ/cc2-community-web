@@ -305,7 +305,17 @@ Printing, paused printing, other machine states or stale telemetry restart the w
 - **Touchscreen extras** – optional Home nozzle and plate long-press menus (switch in **Settings → Integrations**, off by default); with a paired Panda Breath or Dragon Breath, hold the chamber temperature to open its controls.
 - **Diagnostics** – **Settings → About** lists the firmware versions the printer reports, and 35 recognised ELEGOO error codes show ELEGOO's explanation with a help link when the printer sends no message.
 
-See [Community 4.5 – what's new](/whats-new-4-5/) for the full release overview.
+### New in the Stable Edition and Revision 2
+
+- **OctoEverywhere** – opens CC2 Control through **Connect**. Update the OctoEverywhere plugin, set `frontend_port = 8081` under `[relay]` in `octoeverywhere.conf` and restart the plugin. This applies to the default HTTP panel; with the optional HTTPS password enabled, protected remote access needs a separate compatible Companion configuration.
+- **Home Assistant · MQTT Discovery** – adds four read-only sensors for printer state, print progress, nozzle temperature and bed temperature. Configure it under **Settings → Integrations → Home Assistant** and confirm with your LAN code. Off by default; the printer publishes data and accepts no commands through this integration.
+- **Panel access** – optional password protection over HTTPS. Configure the certificate before enabling protection; this setting is independent of SSH.
+- **Remember LAN code** – saves the code in the browser after the printer verifies it. When panel protection is enabled, sign in first.
+- **Trusted hostnames** – **Settings → Connections** allows up to eight names for this printer. DNS, the display name and the HTTPS certificate remain separate.
+- **Automatic chamber light** (optional) – turn it on at print start, choose what happens after a successful print and set an idle timeout. Turning the light back on manually while idle starts a full new countdown.
+- **Faster responses** – the start page and translations are delivered compressed; motion retries and job state after a lost MQTT reply are improved.
+
+See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related
 

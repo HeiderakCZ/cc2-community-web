@@ -28,11 +28,13 @@ Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2
 
 - **Community Firmware** = kompletní firmware (základ ELEGOO + dotykový displej +
   CC2 Control + SSH), instaluje se z USB přes Offline Update.
-  - 4.5 RC R4.26 (nejnovější vydání) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.37.
-  - 4.4.4 (předchozí vydání) – ELEGOO 02.01.01.13, obsahuje CC2 Control 1.2.29.
+  - 4.5 Stable Edition Revision 2 (nejnovější vydání, 30. 12. 2026) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.47.
+  - 4.5 Stable Edition 1.2.46 (předchozí vydání) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.46.
+  - starší vydání: 4.5 RC R4.26 (CC2 Control 1.2.37) a 4.4.4 (CC2 Control 1.2.29).
 - **CC2 Control** = webové rozhraní (`http://PRINTER-IP:8081`), není to firmware.
-  - Panelové updaty (`.cc2update`): 1.2.40 (nejnovější) pro 4.5 RC R4.26 (ruční upload, mění jen web UI);
-    1.2.30 (předchozí) kumulativní pro 4.4.4 Universal 07 / 07 HU. 1.2.31 byla stažena.
+  - Nejnovější CC2 Control 1.2.47 je součástí Rev2 Combo. Panel-only updaty (`.cc2update`), kde jsou nabízeny:
+    např. 1.2.40 pro 4.5 RC R4.26, 1.2.30 pro 4.4.4 Universal 07 / 07 HU. 1.2.31 byla stažena.
+  - CC2 Assist 7.5.0 Rev2 (Windows) pro Rev2 Combo; Clean C2.1 SSH je zvlášť pro classic CC2 a pro CC2L.
 
 ## Vývoj a build
 

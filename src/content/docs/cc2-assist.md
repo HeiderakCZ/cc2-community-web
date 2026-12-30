@@ -1,121 +1,72 @@
 ---
-title: "CC2 Assist: backup, cleanup and FEL recovery"
-description: Backup, cleanup and FEL recovery for the Centauri Carbon 2 on Windows with CC2 Assist 7.4.16 RC5 (beta).
+title: "CC2 Assist: backup, cleanup and Canvas restore"
+description: CC2 Assist 7.5.0 Rev2 for Windows x64 – backups, archive cleanup, package and version checks and Canvas restore for the Centauri Carbon 2 and CC2L.
 ---
 
-[Project homepage](https://github.com/Neme77/centauri-carbon-2-community/blob/main/README.md) · [Download CC2 Assist 7.4.16 RC5 (release page)](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.4.16-RC5)
+[CC2 Assist 7.5.0 Rev2 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.5.0-Rev2) · [Download CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2/CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip) · [ZIP checksum](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2/CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip.sha256.txt)
 
-Windows · English / Italiano · **Centauri Carbon 2 only**.
+Windows x64 · CC2 and CC2L (ST7102) · for **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47).
 
-CC2 Assist 7.4.16 RC5 is a separate Windows x64 maintenance, backup and recovery tool — not printer firmware. It supports Community 4.5 RC R4.26, recognises R4.24 and the corrected R4.25 LAN Combo, and does not include the R4.26 Combo. The executable is unsigned; verify the SHA-256 checksum before running it:
+CC2 Assist is a separate maintenance tool – not printer firmware. Use the **Rev2** build with the Revision 2 Combo: the executable still shows **7.5.0**, so tell builds apart by checksum. The release checks network, startup and Canvas files on both models; check the detected model, firmware and Control version before proceeding.
+
+:::note[Normal firmware updates do not need CC2 Assist]
+CC2 Assist is not needed for a normal update. Install or update Community Firmware from the printer touchscreen with Offline Update, as described in [Updating firmware](/updating-firmware/).
+:::
+
+**Verify before running (SHA-256):**
 
 ```text
-f562bef8a6b7ab4000f612df13412e7b45b4320abf4c149bd7d9c0067b7133a6
+c4ac0adfe91b5f21dfe1e56b6ce3bace8da7fe545da945bc6dae044e2e072778  CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip
+de6a022a59763666f5d962d4bde5b8dbd1ab58cf5c5164d1113be91e61c527ad  CC2-Assist-V7.5.0.exe
 ```
 
-Extract the entire ZIP and open **CC2-Assist.exe**. Python, WSL, XFEL and firmware downloads are not required separately: the app includes XFEL and its original-base **02.01.01.13 + SSH** recovery images. The appropriate Windows FEL USB driver must already be configured; if identification fails, keep the report and ask for setup help before continuing.
+Verify the ZIP checksum, extract it into a fresh folder and read `READ-FIRST-IT-EN.txt`. Check the extracted executable against its checksum. Select the physical printer model and a private backup folder for that printer. Stop if the SSH host key changes.
 
-:::note[Normal firmware updates do not need FEL]
-CC2 Assist is not needed for a normal Community firmware update. Install or update firmware from the printer touchscreen as described in [Updating firmware](/updating-firmware/); use CC2 Assist only for backups, cleanup and recovery.
-:::
-
-:::caution[Scope]
-Physical C2.1 recovery and CC2L writes remain unqualified. C1 and C2.1 are for classic CC2 only.
-:::
-
-## Choose the right workflow
+## What CC2 Assist can do
 
 | Situation | Use |
 | --- | --- |
-| Printer works and you want a backup | **SSH & backup**, using the printer IP and root SSH password. |
-| Remove reviewed obsolete archives | Back up and verify the recognised archives on the PC, then use the app's cleanup action. Active components, RFID and calibrations are protected by this workflow. |
-| Printer firmware needs recovery | **FEL collection**, then **FEL recovery**, following the steps below. |
-| Working printer, testing compatibility only | Complete the read-only FEL checks and stop before **Factory recovery**. |
+| Check a downloaded package on your PC | **F1 → Check file** – recognises the package on the PC, including the separate classic CC2 and CC2L Clean SSH C2.1 files. |
+| Check what is installed on the printer | **Firmware 4.5 → Check current source** – reads the installed firmware base and panel version separately over SSH. A separate update may have changed the active panel. |
+| Back up and clean old archives | **Cleanup → Back up old archives** on CC2, or **Plates · CC2L → Save archives** on CC2L. |
+| Restore the original Canvas firmware | **Canvas → Check Canvas**, then follow the phases below. |
+| Install or update firmware | Not CC2 Assist – use [Offline Update](/updating-firmware/) from a USB drive. |
 
-:::caution[SSH cleanup and factory recovery are different operations]
-Factory recovery resets the shared overlay and user settings, including Wi-Fi, G-code and calibrations. It is designed to preserve the identity partition and RFID files; this preservation has offline validation, but the complete new reset on a board containing real user data remains a beta trial. It does not program the Canvas MCU. Back up anything you need over SSH first if the printer is accessible.
+SSH operations on the Stable Edition require the matching full Combo: CC2 Assist 7.5.0 Rev2 is built for Community 4.5 Stable Edition Revision 2 with CC2 Control 1.2.47. A panel update alone leaves the underlying firmware unchanged.
+
+## Back up and clean old archives
+
+1. Wait for a cold, idle printer with all heater targets at zero, an empty queue and no pending operations.
+2. On **classic CC2** choose **Cleanup → Back up old archives**; on **CC2L** choose **Plates · CC2L → Save archives**.
+3. `ARCHIVES_VERIFIED_NO_DELETION` confirms the backup without deleting anything. Review `targets.txt` and `anomalie.txt`.
+4. Only if you want to delete all eligible items, choose **Clean backed-up archives** on CC2 or **Clean saved** on CC2L in the same session and confirm.
+5. Keep the PC backup. Wait for `REVIEWED_ARCHIVES_CLEANUP_COMPLETE`. If the button stays disabled or you see STOP, HOLD or an error, keep the report and stop. Never retry a cleanup with an uncertain outcome.
+
+## Restore the original Canvas firmware on Stable 1.2.47 Rev2
+
+Keep CC2 Control running on the printer and the panel available for confirmations and reconciliation. On **classic CC2** open **SSH & backup**; on **CC2L** open **Plates · CC2L**. Set up the connection and the PC folder. Confirm the printer is idle with no RFID operation or update in progress.
+
+Open **Canvas → Check Canvas**. Assist checks the model, session, journal and original backup. If you only want to check the status, stop here – no firmware is transferred at this stage. The check cannot verify the physical contents of the flash.
+
+:::caution[Check code 125]
+If the check returns code 125, stop and keep the report. Leave permissions unchanged. Assist recognises the ELEGOO `/opt` directory with mode `0775` when both owner and group are `root`; it also checks the UDISK mount and keeps all checks on subdirectories.
 :::
 
-## 1. Make and check the USB FEL cable
+1. Only if you want to remove the RFID modification and Assist confirms phase 5: wait for a cold, idle printer, tick the confirmation, choose **Restore Canvas .44** within three minutes and confirm once. Keep power and the connection on and do not start other operations.
+2. Wait for a successful phase 7 result before rebooting manually. Give Control time to verify the result, then check the state in Assist.
+3. At phase 8 confirm **Restore original startup** separately. If Assist does not offer this action, use Control. Follow one procedure only. Reboot manually when prompted. If phase 9 remains after reboot, keep the journal and backup and use **Reconcile RFID** in Control. Archive the marker only if Control verifies the migration and offers this action, and follow its reboot prompt. Phase 10 confirms software completion without a physical flash readback.
+4. If the connection drops or the outcome is uncertain, do not repeat the transfer or reboot. Use **Read Canvas status** only, or reopen the same operation with **Open Canvas operation**.
 
-Use a **USB-A male data cable** and four insulated female contacts in a compatible 1×4 housing, or suitable individual female sockets. Check the actual header's pitch and fit. A USB-to-TTL/UART adapter is not used for this connection.
+## Safety notes
 
-### Identify the board connector
+- Keep every backup, report and log. Raw reports can contain identity data, configuration and network information – keep them private and never publish passwords, LAN access codes or tokens.
+- If a check fails or an operation has an uncertain result, stop and retain the report. Do not retry a Canvas write.
+- A normal Community firmware update from USB with the standard display needs no device operation in CC2 Assist.
+- For help, [open a support issue](https://github.com/Neme77/centauri-carbon-2-community/issues/new/choose) with the app version, printer model, final message and failed step.
 
-Keep the reference photo upright: **heatsink above, buzzer to the right**. The four-pin **J6** header is below the **SW2 / FEL** button.
+## Related
 
-<a href="/images/cc2-assist/cc2-mainboard-reference.jpg"><img src="/images/cc2-assist/cc2-mainboard-reference.jpg" alt="Neme77's CC2 mainboard: heatsink above, SW2 button above J6, buzzer to the right" width="430"></a>
-
-Photo: Neme77. It illustrates the previously tested board layout; it does not establish the pinout of an unknown revision.
-
-### Electrical connections and orientation
-
-<a href="/images/cc2-assist/cc2-fel-cable-map.svg"><img src="/images/cc2-assist/cc2-fel-cable-map.svg" alt="CC2 J6 orientation and four-wire electrical mapping to USB-A contacts" width="800"></a>
-
-| J6, left to right in the upright photo | USB-A male electrical contact | Typical colour only |
-| --- | --- | --- |
-| 1 — GND | 4 — GND | Black |
-| 2 — DP / D+ | 3 — D+ | Green |
-| 3 — DM / D− | 2 — D− | White |
-| 4 — +5 V | 1 — VBUS +5 V | Red |
-
-USB contact numbers identify electrical contacts, **not left/right positions on a drawing of the plug face**. Front/rear and plug/socket views can be mirrored. Check the plug manufacturer's numbering. Do not rely on wire colours alone.
-
-With the cable disconnected from **both PC and board**, check each of the four paths with a continuity meter. Check for shorts between different contacts, especially +5 V to GND or the data lines. Insulate each joint, add strain relief, keep the exposed data-pair section short, and mark the socket's GND end. For the full assembly checklist, open **FEL-CABLE-GUIDE-EN.html** from the extracted ZIP; **FEL-CABLE-ASSEMBLY-EN.txt** is the plain-text version.
-
-## 2. Connect in FEL and collect the BEFORE reports
-
-1. Disconnect printer mains power. With the PC USB unplugged, fit the cable to J6 and recheck orientation. In this procedure the board uses **PC USB power only**. Never combine PC USB +5 V and printer mains power.
-2. Hold **SW2 / FEL**, connect USB to the PC, then release the button. Do not run motors, heaters or a print from USB power. Close other FEL/XFEL tools.
-3. Open CC2 Assist and select **English** at the bottom. Set **Save on PC** to a new empty folder for this board and attempt. Use the same folder for **Reports on PC** in **FEL collection**.
-4. Turn off **Simulate FEL offline**, confirm the FEL setup and click **Identify board**. The tested identification starts with `AWUSBFEX ID=0x00185900(R528/T113)`.
-5. Click **Collect boot environments & A headers**. Wait for `FEL_READ_ONLY_COLLECTION_COMPLETE`. Keep the entire `fel-capture-...` folder and its private ZIP.
-
-:::caution[Read-only collection]
-These checks read eMMC and temporarily use SRAM; they do not write eMMC or select a boot slot. Demo/simulation mode does not test the connected board. Use separate report folders for different boards. Do not share raw captures or backups publicly.
-:::
-
-## 3. Prepare the board-specific kit and check it
-
-1. In **FEL recovery**, select the full **fel-capture-... folder containing result.json**. Do not select its private ZIP or an inner emmc-header folder.
-2. Click **Prepare kit from collection**. The app fills in the generated kit; you do not need to find or select a separate firmware file.
-3. Click **Check before writing**. Continue only after `GENERIC_FEL_READ_ONLY_PASSED`. Preserve the report. The check expires after ten minutes; run a fresh check if you wait longer before writing.
-4. **For a read-only compatibility test, stop here.** Send the BEFORE reports privately. Do not reset a working printer just to test recovery.
-
-:::caution[Kit checks and refusals]
-The kit checks this board's identity, both boot environments and admitted geometry. The two measured capacities are **15,269,888** and **15,307,776 sectors**. A matching capacity alone does not prove another board revision is supported. Never bypass a refusal by editing a manifest or using someone else's kit.
-:::
-
-## 4. Factory recovery — only when recovery is needed
-
-1. Read what will be reset above. Confirm the printer model in the app.
-2. Keep USB-only power connected. Click **Factory recovery** and enter **RESET FACTORY** when requested.
-3. Keep the PC awake, power stable and USB connected through the entire operation. Earlier spare-board recovery took about two hours; the full beta workflow may differ. Repeated progress counts can occur during readback and do not establish completion by themselves.
-4. Wait for **FACTORY_RECOVERY_READY_FOR_MANUAL_BOOT_A**. An image-write message alone is not sufficient. The app writes and verifies A, selects A and collects fresh FEL evidence. It does not rewrite B firmware images.
-5. Keep the `factory-recovery-...` report and the new `fel-capture-...` folders. **There is no automatic reboot. Do not run Boot A/B separately** after this successful factory recovery: A has already been selected.
-
-:::caution[If a step fails]
-Preserve the whole attempt's reports and ask for help. Do not automatically retry, force a boot switch or erase recovery records.
-:::
-
-## 5. First boot and finish recovery
-
-1. Only after the success message, **disconnect PC USB first**. Then reconnect normal mains power and boot manually. Never leave both connected together in this procedure.
-2. Check touchscreen, firmware version and Wi-Fi; reconnect Wi-Fi on the display. Do not begin a print or Canvas/RFID operation during recovery checks.
-3. In **SSH & backup**, turn off **Offline demo** and enter the printer IP and recovery image's root SSH password. Overlay reset may have removed the old community password. Do not include passwords in reports.
-4. In **Finish recovery**, select the **factory-recovery-... folder**, not a fel-capture folder. Click **Verify, back up and finish**.
-5. Wait for **FACTORY_RECOVERY_COMPLETE**. Retain the `factory-postboot-...` report and **critical.PRIVATE.tar**, the verified identity/RFID backup. Finishing saves and verifies that backup before deleting the old user data set aside on the printer; it is not a backup of discarded G-code/settings.
-6. Retain the AFTER diagnostics and complete **TEST-REPORT.txt**. Follow **REPORTS-CHECKLIST.txt** and send the attempt's reports privately. Recalibrate after the factory reset before normal printing.
-
-This restores the bundled **original .13 + SSH recovery image**, which is modified to provide recovery/SSH; it is not the byte-identical vendor firmware and is not Universal 07. Community firmware installation is a separate step: confirm successful recovery and follow the [firmware installation guide](/updating-firmware/).
-
-## Validation and support
-
-- **Physically checked:** read-only FEL collection on both measured mainboard variants; earlier spare-board A write, full readback and boot to original .13 + SSH.
-- **SSH cleanup:** exercised on a real printer preserving RFID, calibrations and active components.
-- **Offline checks:** 24 application executable checks and ARM checks of the new overlay/user-data reset.
-- **Still beta:** the complete newer factory reset on a board with populated user data. Earlier successful recoveries do not validate every new reset path.
-
-For help, [open a support issue](https://github.com/Neme77/centauri-carbon-2-community/issues/new/choose) with the app version, board/printer model, final message and failed step. Keep raw reports private: they can contain identity data, configuration and network information. Recovery does not repair hardware faults.
-
-Source material: the photo and signal map included in the published app ZIP; [OpenCentauri CC2 mainboard reference](https://docs.opencentauri.cc/hardware/CC2/mainboard/) and [USB 2.0 specification](https://www.alsa-project.org/files/pub/manuals/usb/usb_20.pdf).
+- [Updating firmware](/updating-firmware/) – firmware and CC2 Control updates, optional extras.
+- [Canvas & filament management](/canvas-filament-management/) – Canvas, RFID and spool management in CC2 Control.
+- [What's new in Community 4.5](/whats-new-4-5/)
+- [GitHub repository](https://github.com/Neme77/centauri-carbon-2-community)
