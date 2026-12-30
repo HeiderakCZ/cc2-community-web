@@ -13,6 +13,11 @@ export default defineConfig({
       title: 'CC2 Community',
       description:
         'Community firmware, CC2 Control and guides for the ELEGOO Centauri Carbon 2 – install, update, set up and troubleshoot.',
+      defaultLocale: 'root',
+      locales: {
+        root: { label: 'English', lang: 'en' },
+        cs: { label: 'Čeština', lang: 'cs' },
+      },
       social: [
         { icon: 'github', label: 'GitHub', href: github },
         { icon: 'discord', label: 'Discord', href: discord },
@@ -21,35 +26,91 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Start here',
+          translations: { cs: 'Začínáme' },
           items: [
-            { label: 'What is Community Firmware?', slug: 'what-is-community-firmware' },
-            { label: 'First installation', slug: 'first-installation' },
-            { label: 'Updating firmware', slug: 'updating-firmware' },
-            { label: "What's new in 4.5", slug: 'whats-new-4-5' },
+            {
+              label: 'What is Community Firmware?',
+              translations: { cs: 'Co je Community Firmware?' },
+              slug: 'what-is-community-firmware',
+            },
+            {
+              label: 'First installation',
+              translations: { cs: 'První instalace' },
+              slug: 'first-installation',
+            },
+            {
+              label: 'Updating firmware',
+              translations: { cs: 'Aktualizace firmwaru' },
+              slug: 'updating-firmware',
+            },
+            {
+              label: "What's new in 4.5",
+              translations: { cs: 'Co je nového v 4.5' },
+              slug: 'whats-new-4-5',
+            },
           ],
         },
         {
           label: 'Task guides',
+          translations: { cs: 'Návody podle úkolu' },
           items: [
-            { label: 'All guides', slug: 'guides' },
-            { label: 'Print management', slug: 'print-management' },
-            { label: 'Bed levelling & calibration', slug: 'bed-levelling-calibration' },
-            { label: 'Canvas & filament management', slug: 'canvas-filament-management' },
+            {
+              label: 'All guides',
+              translations: { cs: 'Přehled návodů' },
+              slug: 'guides',
+            },
+            {
+              label: 'Print management',
+              translations: { cs: 'Správa tisku' },
+              slug: 'print-management',
+            },
+            {
+              label: 'Bed levelling & calibration',
+              translations: { cs: 'Vyrovnání a kalibrace podložky' },
+              slug: 'bed-levelling-calibration',
+            },
+            {
+              label: 'Canvas & filament management',
+              translations: { cs: 'Canvas a správa filamentu' },
+              slug: 'canvas-filament-management',
+            },
           ],
         },
         {
           label: 'When something goes wrong',
+          translations: { cs: 'Když něco nefunguje' },
           items: [
-            { label: 'Troubleshooting', slug: 'troubleshooting' },
-            { label: 'FAQ', slug: 'faq' },
+            {
+              label: 'Troubleshooting',
+              translations: { cs: 'Odstraňování problémů' },
+              slug: 'troubleshooting',
+            },
+            {
+              label: 'FAQ',
+              translations: { cs: 'Časté otázky (FAQ)' },
+              slug: 'faq',
+            },
           ],
         },
         {
           label: 'Advanced',
+          translations: { cs: 'Pro pokročilé' },
           items: [
-            { label: 'Configuration & access', slug: 'configuration-access' },
-            { label: 'Advanced tools & integrations', slug: 'advanced-tools-integrations' },
-            { label: 'CC2 Assist', slug: 'cc2-assist' },
+            {
+              label: 'Configuration & access',
+              translations: { cs: 'Konfigurace a přístup' },
+              slug: 'configuration-access',
+            },
+            {
+              label: 'Advanced tools & integrations',
+              translations: { cs: 'Pokročilé nástroje a integrace' },
+              slug: 'advanced-tools-integrations',
+            },
+            {
+              label: 'CC2 Assist',
+              translations: { cs: 'CC2 Assist' },
+              slug: 'cc2-assist',
+            },
           ],
         },
       ],
