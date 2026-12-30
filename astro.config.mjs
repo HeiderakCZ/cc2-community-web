@@ -17,6 +17,7 @@ export default defineConfig({
       locales: {
         root: { label: 'English', lang: 'en' },
         cs: { label: 'Čeština', lang: 'cs' },
+        pl: { label: 'Polski', lang: 'pl' },
       },
       social: [
         { icon: 'github', label: 'GitHub', href: github },
@@ -26,89 +27,89 @@ export default defineConfig({
       sidebar: [
         {
           label: 'Start here',
-          translations: { cs: 'Začínáme' },
+          translations: { cs: 'Začínáme', pl: 'Zacznij tutaj' },
           items: [
             {
               label: 'What is Community Firmware?',
-              translations: { cs: 'Co je Community Firmware?' },
+              translations: { cs: 'Co je Community Firmware?', pl: 'Czym jest Community Firmware?' },
               slug: 'what-is-community-firmware',
             },
             {
               label: 'First installation',
-              translations: { cs: 'První instalace' },
+              translations: { cs: 'První instalace', pl: 'Pierwsza instalacja' },
               slug: 'first-installation',
             },
             {
               label: 'Updating firmware',
-              translations: { cs: 'Aktualizace firmwaru' },
+              translations: { cs: 'Aktualizace firmwaru', pl: 'Aktualizacja firmware' },
               slug: 'updating-firmware',
             },
             {
               label: "What's new in 4.5",
-              translations: { cs: 'Co je nového v 4.5' },
+              translations: { cs: 'Co je nového v 4.5', pl: 'Co nowego w 4.5' },
               slug: 'whats-new-4-5',
             },
           ],
         },
         {
           label: 'Task guides',
-          translations: { cs: 'Návody podle úkolu' },
+          translations: { cs: 'Návody podle úkolu', pl: 'Poradniki według zadań' },
           items: [
             {
               label: 'All guides',
-              translations: { cs: 'Přehled návodů' },
+              translations: { cs: 'Přehled návodů', pl: 'Wszystkie poradniki' },
               slug: 'guides',
             },
             {
               label: 'Print management',
-              translations: { cs: 'Správa tisku' },
+              translations: { cs: 'Správa tisku', pl: 'Zarządzanie drukiem' },
               slug: 'print-management',
             },
             {
               label: 'Bed levelling & calibration',
-              translations: { cs: 'Vyrovnání a kalibrace podložky' },
+              translations: { cs: 'Vyrovnání a kalibrace podložky', pl: 'Poziomowanie stołu i kalibracja' },
               slug: 'bed-levelling-calibration',
             },
             {
               label: 'Canvas & filament management',
-              translations: { cs: 'Canvas a správa filamentu' },
+              translations: { cs: 'Canvas a správa filamentu', pl: 'Canvas i zarządzanie filamentem' },
               slug: 'canvas-filament-management',
             },
           ],
         },
         {
           label: 'When something goes wrong',
-          translations: { cs: 'Když něco nefunguje' },
+          translations: { cs: 'Když něco nefunguje', pl: 'Gdy coś nie działa' },
           items: [
             {
               label: 'Troubleshooting',
-              translations: { cs: 'Odstraňování problémů' },
+              translations: { cs: 'Odstraňování problémů', pl: 'Rozwiązywanie problemów' },
               slug: 'troubleshooting',
             },
             {
               label: 'FAQ',
-              translations: { cs: 'Časté otázky (FAQ)' },
+              translations: { cs: 'Časté otázky (FAQ)', pl: 'Częste pytania (FAQ)' },
               slug: 'faq',
             },
           ],
         },
         {
           label: 'Advanced',
-          translations: { cs: 'Pro pokročilé' },
+          translations: { cs: 'Pro pokročilé', pl: 'Dla zaawansowanych' },
           items: [
             {
               label: 'Configuration & access',
-              translations: { cs: 'Konfigurace a přístup' },
+              translations: { cs: 'Konfigurace a přístup', pl: 'Konfiguracja i dostęp' },
               slug: 'configuration-access',
             },
             {
               label: 'Advanced tools & integrations',
-              translations: { cs: 'Pokročilé nástroje a integrace' },
+              translations: { cs: 'Pokročilé nástroje a integrace', pl: 'Zaawansowane narzędzia i integracje' },
               slug: 'advanced-tools-integrations',
             },
             {
               label: 'CC2 Assist',
-              translations: { cs: 'CC2 Assist' },
+              translations: { cs: 'CC2 Assist', pl: 'CC2 Assist' },
               slug: 'cc2-assist',
             },
           ],

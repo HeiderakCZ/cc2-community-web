@@ -73,6 +73,10 @@ The LAN access code is used by supported local applications and printer access w
 
 Never publish either credential in a public support request.
 
+### What are the default SSH login details?
+
+The default SSH login for Community Firmware is username **`root`** with password **`MTY4ODE2`**. The SSH password is not the same as the LAN access code. If you have changed the password on your printer, use your own. Never expose the SSH service directly to the public internet.
+
 ### Can I access the printer remotely over the internet?
 
 The standard CC2 Control interface is intended for local network access. Remote access requires a separately configured and secured network solution.

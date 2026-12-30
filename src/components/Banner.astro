@@ -1,10 +1,11 @@
 ---
 const route = (Astro.locals as any).starlightRoute;
 const locale: string = route?.locale ?? 'root';
-const text =
-  locale === 'cs'
-    ? 'Prototyp · ukázka nové dokumentace – není to ostrý web'
-    : 'Prototype · preview of the new documentation – not the final site';
+const texts: Record<string, string> = {
+  cs: 'Prototyp · ukázka nové dokumentace – není to ostrý web',
+  pl: 'Prototyp · podgląd nowej dokumentacji – to nie jest docelowa strona',
+};
+const text = texts[locale] ?? 'Prototype · preview of the new documentation – not the final site';
 ---
 
 <div class="cc2-proto-banner" data-pagefind-ignore>{text}</div>

@@ -84,8 +84,13 @@ Community Firmware provides local SSH access for maintenance and troubleshooting
 | --- | --- |
 | Protocol | SSH |
 | Username | `root` |
+| Default password | `MTY4ODE2` |
 | Host | Printer local IP address |
 | Port | `22` (default SSH port) |
+
+:::note[Default SSH login]
+The default SSH login for Community Firmware is username **`root`** with password **`MTY4ODE2`**.
+:::
 
 ### Connect from Windows
 
@@ -97,11 +102,11 @@ Community Firmware provides local SSH access for maintenance and troubleshooting
    ```
 
 3. Replace `PRINTER-IP` with the printer's local IP address.
-4. Enter the SSH password when prompted.
+4. Enter the SSH password when prompted – by default `MTY4ODE2`.
 
 Password characters are not displayed while typing. This is normal SSH behavior.
 
-Use the SSH password configured for your Community Firmware installation.
+Use the default password `MTY4ODE2`, or your own password if you have changed the SSH password on your printer.
 
 :::caution[The SSH password is not the LAN access code]
 The SSH password and the printer LAN access code are two different credentials.

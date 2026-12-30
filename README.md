@@ -20,6 +20,7 @@ Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2
   - `troubleshooting.md`, `faq.md` – když něco nefunguje.
   - `configuration-access.md`, `cc2-assist.md` – pro pokročilé.
   - `cs/index.md` a `cs/first-installation.md` – česká verze úvodu a První instalace (test vícejazyčnosti).
+  - `pl/index.md` a `pl/first-installation.md` – polská verze úvodu a Pierwsza instalacja.
 - `src/components/Banner.astro` – horní lišta „Prototype“ (před spuštěním na www odebrat).
 - `src/styles/custom.css` – vzhled podle www (tmavá navy + tyrkysová), karty, světlý i tmavý režim.
 - `public/images/` – screenshoty CC2 Control a obrázky CC2 Assist (z wiki).
@@ -28,13 +29,15 @@ Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2
 ## Jazyky
 
 - Výchozí jazyk (kořen `/`) je angličtina (`locales.root` s `lang: 'en'`).
-- Test vícejazyčnosti: přidána **čeština** (`/cs/`): `locales.cs` v `astro.config.mjs`
-  a složka `src/content/docs/cs/`.
-  - Přeložené jsou 2 stránky: `cs/index.md` (domovská) a `cs/first-installation.md` (První instalace).
-  - Ostatní české stránky (`/cs/<slug>/`) Starlight vygeneruje **fallbackem z angličtiny**
-    (obsah anglicky, nad ním české upozornění „Tento obsah zatím není dostupný ve vašem jazyce.“).
-  - České popisky sidebaru jsou v `astro.config.mjs` (`translations: { cs: '…' }`).
-- Překlad další stránky = založit `src/content/docs/cs/<stejný-slug>.md`; přidání dalšího jazyka =
+- Test vícejazyčnosti: přidána **čeština** (`/cs/`) a **polština** (`/pl/`):
+  `locales.cs` / `locales.pl` v `astro.config.mjs` a složky `src/content/docs/cs/`, `src/content/docs/pl/`.
+  - V každém jazyce jsou přeložené 2 stránky: `index.md` (domovská) a `first-installation.md`
+    (První instalace / Pierwsza instalacja).
+  - Ostatní stránky (`/cs/<slug>/`, `/pl/<slug>/`) Starlight vygeneruje **fallbackem z angličtiny**
+    (obsah anglicky, nad ním upozornění v daném jazyce).
+  - Popisky sidebaru a lišta „Prototyp“ jsou lokalizované v `astro.config.mjs` (`translations`)
+    a `src/components/Banner.astro`.
+- Překlad další stránky = založit `src/content/docs/<lang>/<stejný-slug>.md`; přidání dalšího jazyka =
   řádek v `locales` + složka + `translations` v sidebaru.
 - Hledání (Pagefind) je součástí buildu, indexuje se automaticky.
 
