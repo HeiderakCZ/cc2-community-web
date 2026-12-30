@@ -11,9 +11,9 @@ Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2
   - `index.md` – domovská stránka (splash s hero, tři kroky pro nováčky, karty,
     vysvětlení rozdílu Community Firmware vs CC2 Control, odkazy na releases).
   - `what-is-community-firmware.md` – co to je, podpora, která verze.
-  - `first-installation.md` – první instalace (4.5 RC R4.26).
+  - `first-installation.md` – první instalace (4.5 Stable Edition Revision 2).
   - `updating-firmware.md` – aktualizace firmwaru i panelové updaty CC2 Control.
-  - `whats-new-4-5.md` – novinky Community 4.5 RC R4.26 a galerie CC2 Control.
+  - `whats-new-4-5.md` – novinky Community 4.5 Stable Edition Revision 2 a galerie CC2 Control.
   - `guides.md` – rozcestník návodů podle úkolu.
   - `print-management.md`, `bed-levelling-calibration.md`,
     `canvas-filament-management.md`, `advanced-tools-integrations.md` – návody.
@@ -28,13 +28,14 @@ Cílové umístění: **https://www.cc2community.tech/** (nyní test na test.cc2
 
 - **Community Firmware** = kompletní firmware (základ ELEGOO + dotykový displej +
   CC2 Control + SSH), instaluje se z USB přes Offline Update.
-  - 4.5 Stable Edition Revision 2 (nejnovější vydání, 30. 12. 2026) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.47.
-  - 4.5 Stable Edition 1.2.46 (předchozí vydání) – ELEGOO 02.02.00.03 + SSH, obsahuje CC2 Control 1.2.46.
-  - starší vydání: 4.5 RC R4.26 (CC2 Control 1.2.37) a 4.4.4 (CC2 Control 1.2.29).
+  - **Community 4.5 Stable Edition Revision 2** (jediná uváděná, nejnovější stable verze) –
+    ELEGOO 02.02.00.03 + SSH, obsahuje **CC2 Control 1.2.47**.
 - **CC2 Control** = webové rozhraní (`http://PRINTER-IP:8081`), není to firmware.
-  - Nejnovější CC2 Control 1.2.47 je součástí Rev2 Combo. Panel-only updaty (`.cc2update`), kde jsou nabízeny:
-    např. 1.2.40 pro 4.5 RC R4.26, 1.2.30 pro 4.4.4 Universal 07 / 07 HU. 1.2.31 byla stažena.
+  - **CC2 Control 1.2.47** je součástí Rev2 Combo; budoucí kompatibilní panel-only updaty hlásí zvonek.
   - CC2 Assist 7.5.0 Rev2 (Windows) pro Rev2 Combo; Clean C2.1 SSH je zvlášť pro classic CC2 a pro CC2L.
+
+Pravidlo pro web: uvádět vždy jen aktuální stable verzi (Rev2 · CC2 Control 1.2.47),
+žádné předchozí verze ani stažená vydání.
 
 ## Vývoj a build
 

@@ -13,7 +13,7 @@ One firmware download for both Centauri Carbon 2 models: the unified **Combo** c
 | **Centauri Carbon 2 L** · ST7102 | Original ELEGOO touchscreen and driver with the same CC2 Control in your browser. |
 
 :::note[Latest release]
-This page describes the latest Community Firmware release, **4.5 Stable Edition Revision 2** (includes CC2 Control 1.2.47, base ELEGOO 02.02.00.03). The previous release is Community 4.5 Stable Edition 1.2.46 (includes CC2 Control 1.2.46); Community 4.5 RC R4.26 and Community 4.4.4 remain available on GitHub.
+This page describes the latest Community Firmware release, **4.5 Stable Edition Revision 2** (includes CC2 Control 1.2.47, base ELEGOO 02.02.00.03).
 :::
 
 :::caution[Carbon models only]
@@ -52,7 +52,7 @@ The full installation guide is [docs/INSTALL_COMBO.md](https://github.com/Neme77
 - **RFID status** reuses the result for an unchanged running application; RFID actions still check it again. Thanks to AJIADb9 for [#548](https://github.com/Neme77/centauri-carbon-2-community/pull/548), including the earlier motion retry and MQTT improvements.
 - **Hungarian translations** with clearer safety, heating and calibration messages. Thanks to pezso92 for [#559](https://github.com/Neme77/centauri-carbon-2-community/pull/559).
 
-## Also new in the Stable Edition (1.2.46)
+## Also new in the Stable Edition
 
 - **OctoEverywhere** now opens CC2 Control through **Connect**. Update the OctoEverywhere plugin, set `frontend_port = 8081` under `[relay]` in `octoeverywhere.conf` and restart the plugin. This applies to the default HTTP panel; with the optional HTTPS password enabled, protected remote access needs a separate compatible Companion configuration.
 - **Home Assistant · MQTT Discovery** adds four read-only sensors – printer state, print progress, nozzle temperature and bed temperature. Use your existing MQTT broker with discovery enabled and the default prefix. Configure the printer under **Settings → Integrations → Home Assistant** and confirm with your LAN code. Off by default; the printer publishes data and accepts no commands through this integration.
@@ -223,7 +223,6 @@ Full details: [Updating firmware](/updating-firmware/) · [First installation](/
 ## Resources
 
 - [V4.5-Stable-Rev2-1.2.47 release notes](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47)
-- [V4.5-Stable-1.2.46 release notes](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-1.2.46)
 - [All releases and checksums](https://github.com/Neme77/centauri-carbon-2-community/releases)
 - [Installation guide (INSTALL_COMBO)](https://github.com/Neme77/centauri-carbon-2-community/blob/main/docs/INSTALL_COMBO.md)
 - [Changelog](https://github.com/Neme77/centauri-carbon-2-community/blob/main/CHANGELOG.md)

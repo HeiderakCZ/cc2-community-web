@@ -59,13 +59,10 @@ All downloads are published on [GitHub Releases](https://github.com/Neme77/centa
 | Release | ELEGOO base | CC2 Control included | Notes |
 | --- | --- | --- | --- |
 | **Community 4.5 Stable Edition Revision 2** – latest release | `02.02.00.03` with SSH | 1.2.47 | One unified Combo for classic CC2 and CC2L |
-| **Community 4.5 Stable Edition 1.2.46** – previous release | `02.02.00.03` with SSH | 1.2.46 | Previous release |
-
-Older releases: Community 4.5 RC R4.26 (CC2 Control 1.2.37, ELEGOO `02.02.00.03`) and Community 4.4.4 (CC2 Control 1.2.29, ELEGOO `02.01.01.13`) remain available on GitHub.
 
 - **New to Community Firmware?** Follow [First installation](/first-installation/) to install Community 4.5 Stable Edition Revision 2.
-- **Already running Community Firmware?** Follow [Updating firmware](/updating-firmware/). You can upgrade directly from Community 4.5 RC R4.26 or Stable 1.2.45 / 1.2.46 to Revision 2; check the upgrade path for other bases first.
-- **Only want a newer web interface?** Where offered, a signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates**. It changes only the web panel and must match your installed Community Firmware version. **CC2 Control 1.2.47 is included in the Revision 2 Combo**, so no separate panel update is needed after installing it; compatible future panel updates are announced by the update bell in CC2 Control.
+- **Already running Community Firmware?** Follow [Updating firmware](/updating-firmware/), which checks your model and upgrade path first.
+- **Only want a newer web interface?** Where offered, a signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates**. It changes only the web panel and must match your installed Community Firmware version. **CC2 Control 1.2.47 is already included in the Revision 2 Combo**, so no separate panel update is needed after installing it; compatible future panel updates are announced by the update bell in CC2 Control.
 
 :::note[Latest release]
 Community 4.5 Stable Edition Revision 2 is the latest Community Firmware release. Read the release notes and [What's new in Community 4.5](/whats-new-4-5/) before installing. Optional extras such as the semi-original display kit are only for the classic CC2.
@@ -76,7 +73,7 @@ Community 4.5 Stable Edition Revision 2 is the latest Community Firmware release
 - **This is an independent community project.** It is not an official ELEGOO release, and you install it at your own responsibility. Recovery tools can help with software problems but do not repair hardware faults.
 - **Back up first.** Keep copies of your network settings, calibration, meshes, profiles, a CC2 Control export, the RFID journal and any original backups you already have. A CC2 Control export covers only its own application data.
 - **Read the guide for your situation.** Use [First installation](/first-installation/) if you are coming from original ELEGOO firmware, or [Updating firmware](/updating-firmware/) if Community Firmware is already installed.
-- **Check the compatibility notes.** Update packages are tied to specific Community Firmware versions. For example, the CC2 Control 1.2.40 panel update was for Community 4.5 RC R4.26, and CC2 Control 1.2.30 targets Community 4.4.4 Universal 07 and 07 HU – not an older 4.4.3 base.
+- **Check the compatibility notes.** Update packages are tied to specific Community Firmware versions – always install the package intended for your exact firmware version and read its release notes first.
 
 ## Next steps
 

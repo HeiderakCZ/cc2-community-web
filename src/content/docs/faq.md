@@ -23,7 +23,7 @@ It builds on the original ELEGOO software platform rather than replacing the ent
 
 ### Which Community Firmware release should I install?
 
-The latest release is **Community 4.5 Stable Edition Revision 2** with **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH, delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). The previous release is Community 4.5 Stable Edition 1.2.46 (CC2 Control 1.2.46). Both are full firmware packages installed from a USB drive through Offline Update – see [First installation](/first-installation/). Older releases such as Community 4.5 RC R4.26 and Community 4.4.4 remain on GitHub.
+The latest release is **Community 4.5 Stable Edition Revision 2** with **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH, delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). It is a full firmware package installed from a USB drive through Offline Update – see [First installation](/first-installation/).
 
 ### Is firmware installation the same as a CC2 Control update?
 
@@ -38,11 +38,9 @@ Always use the package and instructions intended for your current installation.
 
 No. Update packages have specific compatibility requirements.
 
-The latest full release is **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47). The full Combo can be installed directly over Community 4.5 RC R4.26 and Stable 1.2.45 / 1.2.46 on either model; check the release notes and update guide for other bases.
+The latest release is **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47). The full Combo can be installed directly over a compatible Community Firmware installation on either model; check the release notes and update guide for your base, especially if it is modified or unidentified.
 
-Panel-only CC2 Control updates are tied to specific firmware bases. For example, CC2 Control 1.2.40 was a panel-only update for Community 4.5 RC R4.26 (from its original Control 1.2.37), and CC2 Control 1.2.30 targets recognised Community Firmware 4.4.4 Universal 07 and 07 HU installations – it is not a direct update path for an arbitrary stock or modified installation, or for Community 4.4.3.
-
-Check the release notes and update guide before installing.
+Panel-only CC2 Control updates are tied to specific firmware bases, and the update bell in CC2 Control only offers packages compatible with your printer model and firmware base. Always check the release notes and update guide before installing.
 
 - [Community Firmware releases](https://github.com/Neme77/centauri-carbon-2-community/releases)
 - [Managed updates guide](https://github.com/Neme77/centauri-carbon-2-community/blob/main/docs/MANAGED_UPDATES.md)

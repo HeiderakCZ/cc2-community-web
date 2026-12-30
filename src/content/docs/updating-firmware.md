@@ -3,7 +3,7 @@ title: Updating firmware
 description: How to update CC2 Community Firmware to Community 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47), install compatible CC2 Control panel updates and use the optional extras.
 ---
 
-This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest release is **Community 4.5 Stable Edition Revision 2** (ELEGOO `02.02.00.03` with SSH, includes CC2 Control 1.2.47). The previous release is **Community 4.5 Stable Edition 1.2.46** (includes CC2 Control 1.2.46); Community 4.5 RC R4.26 (Control 1.2.37) and Community 4.4.4 remain available on GitHub.
+This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest release is **Community 4.5 Stable Edition Revision 2** (ELEGOO `02.02.00.03` with SSH, includes CC2 Control 1.2.47).
 
 There are two different types of updates:
 
@@ -20,7 +20,7 @@ The current release is:
 
 **Community 4.5 Stable Edition Revision 2 · CC2 Control 1.2.47 · ELEGOO 02.02.00.03 · SSH**
 
-**Upgrade path:** you can install this Combo directly over **Community 4.5 RC R4.26**, **Stable 1.2.45** and **Stable 1.2.46** on either model, and over other compatible Community or Clean SSH bases. Ask for a compatibility check before upgrading a customized or unidentified base. Even with the 1.2.47 trial panel you need this full Combo for the ElegooSlicer change – skip Clean and any intermediate Panel Update.
+**Upgrade path:** you can install this Combo directly over an existing Community Firmware installation on either model, and over compatible Clean SSH bases. Ask for a compatibility check before upgrading a customized or unidentified base. Even with the 1.2.47 trial panel you need this full Combo for the ElegooSlicer change – skip Clean and any intermediate Panel Update.
 
 **One firmware download for both models:** the Combo carries two individually signed images and the printer's updater selects the right one for the hardware.
 
@@ -89,11 +89,7 @@ CC2 Control includes an update catalogue and a bell that announces compatible Co
 5. Follow the on-screen instructions and allow the update to finish.
 
 :::caution[Compatibility warning]
-Application-only packages are tied to specific firmware bases. For example, **CC2 Control 1.2.40** was a panel-only update for Community 4.5 RC R4.26 (from its original Control 1.2.37), and **CC2 Control 1.2.30** targets Community 4.4.4 Universal 07 and 07 HU – not an older 4.4.3 base. Always install the package intended for your exact firmware version.
-:::
-
-:::danger[Withdrawn release: CC2 Control 1.2.31]
-The CC2 Control 1.2.31 update was withdrawn by the project. Do not install or retry it, and keep existing reports and backups.
+Application-only packages are tied to specific firmware bases. Always install the package intended for your exact firmware version and read its release notes before installing.
 :::
 
 :::caution[Do not interrupt]
@@ -121,7 +117,7 @@ A separate maintenance tool for backups, archive cleanup, package and version ch
 An optional Community image that returns the printer to the ELEGOO interface and services via **Offline Update**, keeping SSH enabled. CC2 Control will be unavailable and user data may remain on disk. There are two separate images:
 
 - **Classic CC2** – [CC2-Clean-C2.1-SSH](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Clean-C2.1-SSH), for base 02.02.00.03 only. Read the dedicated guide first.
-- **CC2L (ST7102)** – [CC2L-Clean-C2.1-SSH](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2L-Clean-C2.1-SSH). The tested path starts from R4.24 L7 with the original Canvas firmware; ask for confirmation before using it from a different base, including both Stable editions.
+- **CC2L (ST7102)** – [CC2L-Clean-C2.1-SSH](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2L-Clean-C2.1-SSH). The tested path starts from an earlier firmware base with the original Canvas firmware; ask for confirmation before using it from a different base, including the current Stable Edition.
 
 **Before installing Clean, restore and verify the original Canvas firmware if you modified it.** Disabling RFID alone leaves the modified firmware in place.
 

@@ -85,7 +85,6 @@ hero:
     <p>The complete printer package: ELEGOO base firmware, the Community touchscreen, <strong>CC2 Control</strong> and SSH. Installed from a USB drive with <strong>Offline Update</strong>.</p>
     <ul>
       <li><strong>Latest release:</strong> Community 4.5 Stable Edition Revision 2 – includes CC2 Control 1.2.47 on ELEGOO 02.02.00.03</li>
-      <li><strong>Previous release:</strong> Community 4.5 Stable Edition 1.2.46 – includes CC2 Control 1.2.46</li>
     </ul>
     <p class="cc2-panel-links"><a href="/first-installation/">First installation →</a> <a href="/updating-firmware/">Updating firmware →</a></p>
   </div>
@@ -104,12 +103,10 @@ hero:
 
 ## Latest releases
 
-- **Community Firmware 4.5 Stable Edition Revision 2** – latest release for Carbon models; includes CC2 Control 1.2.47 on ELEGOO 02.02.00.03 with SSH. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47) · [What's new](/whats-new-4-5/)
-- **Community Firmware 4.5 Stable Edition 1.2.46** – previous release; includes CC2 Control 1.2.46. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-1.2.46)
-- **CC2 Control 1.2.47** – latest CC2 Control, included in the Revision 2 Combo. Compatible panel updates are announced by the update bell in CC2 Control.
-- **CC2 Control 1.2.46** – previous CC2 Control, included in Community 4.5 Stable Edition 1.2.46.
+- **Community Firmware 4.5 Stable Edition Revision 2** – the latest release for Carbon models; includes **CC2 Control 1.2.47** on ELEGOO 02.02.00.03 with SSH. [Release on GitHub ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47) · [What's new](/whats-new-4-5/)
+- **CC2 Control 1.2.47** – the latest CC2 Control, included in the Revision 2 Combo. Compatible panel updates are announced by the update bell in CC2 Control.
 
-Older releases – Community 4.5 RC R4.26 (CC2 Control 1.2.37) and Community 4.4.4 (CC2 Control 1.2.29) – remain available on [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). All packages, checksums and release notes are there too; always read the release notes for compatibility before installing. Optional extras – the semi-original display kit, CC2 Assist 7.5.0 Rev2 and Clean C2.1 with SSH – are described on the [Updating firmware](/updating-firmware/) page.
+All packages, checksums and release notes are on [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Always read the release notes for compatibility before installing. Optional extras – the semi-original display kit, CC2 Assist 7.5.0 Rev2 and Clean C2.1 with SSH – are described on the [Updating firmware](/updating-firmware/) page.
 
 ## Guides at a glance
 
