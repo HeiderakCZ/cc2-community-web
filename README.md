@@ -78,8 +78,9 @@ npm run preview  # náhled buildu
 
 ## Produkční nasazení (VPS)
 
-- Ostrý web je v `/opt/cc2community/proxy/site` (= `/srv` v Caddy) pro `cc2community.tech`
-  a `www.cc2community.tech`; deployer `cc2-docs-deployer` mountuje tento produkční webroot.
+- Ostrý web je v `/opt/cc2community/proxy/site` (= `/srv` v Caddy) pro `www.cc2community.tech`
+  (kanonická adresa); `cc2community.tech` na něj 301 přesměrovává (zachovává cestu);
+  deployer `cc2-docs-deployer` mountuje tento produkční webroot.
 - `docs.cc2community.tech` (původní wiki) a `test.cc2community.tech` → 301 na
   `https://www.cc2community.tech/`; wiki kontejner je zastavený (data ponechána).
 - Lišta „Prototype“ ani `noindex` už na webu nejsou; `public/robots.txt` indexaci povoluje.
