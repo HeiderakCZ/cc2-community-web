@@ -83,4 +83,5 @@ npm run preview  # náhled buildu
 - `docs.cc2community.tech` (původní wiki) a `test.cc2community.tech` → 301 na
   `https://www.cc2community.tech/`; wiki kontejner je zastavený (data ponechána).
 - Lišta „Prototype“ ani `noindex` už na webu nejsou; `public/robots.txt` indexaci povoluje.
+- Google Analytics 4 (vlastnost „CC2 COMMUNITY WIKI“, měření `G-YXXDLMXSB1`) je vložené v `astro.config.mjs` (`head`).
 - Interní poznámky a příkazy k serveru: `deploy/NAVOD.md` (lokálně, mimo git).
