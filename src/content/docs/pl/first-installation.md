@@ -1,11 +1,11 @@
 ---
 title: Pierwsza instalacja
-description: Jak zainstalować CC2 Community Firmware 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47) na ELEGOO Centauri Carbon 2 lub Centauri Carbon 2 L.
+description: Jak zainstalować CC2 Community Firmware 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47, najnowsza aktualizacja panelu 1.2.48) na ELEGOO Centauri Carbon 2 lub Centauri Carbon 2 L.
 ---
 
 Ten poradnik wyjaśnia, jak zainstalować **CC2 Community Firmware 4.5 Stable Edition Revision 2** na **ELEGOO Centauri Carbon 2** lub **Centauri Carbon 2 L** (wyświetlacz ST7102).
 
-Ujednolicony pakiet Combo bazuje na firmware ELEGOO **02.02.00.03** z **SSH** i zawiera **CC2 Control 1.2.47**. Jedno pobranie zawiera dwa osobno podpisane obrazy, a instalator wybiera właściwy dla Twojej drukarki: klasyczna CC2 otrzymuje ekran dotykowy społeczności, a CC2L zachowuje oryginalny interfejs ELEGOO.
+Ujednolicony pakiet Combo bazuje na firmware ELEGOO **02.02.00.03** z **SSH** i zawiera **CC2 Control 1.2.47**. Jedno pobranie zawiera dwa osobno podpisane obrazy, a instalator wybiera właściwy dla Twojej drukarki: klasyczna CC2 otrzymuje ekran dotykowy społeczności, a CC2L zachowuje oryginalny interfejs ELEGOO. Po instalacji zaktualizuj CC2 Control do najnowszej aktualizacji panelu **1.2.48** przez dzwonek w CC2 Control → **Ustawienia → Aktualizacje**.
 
 <dl class="cc2-meta">
   <div><dt>Wersja</dt><dd>Community 4.5 Stable Edition Rev2</dd></div>
@@ -106,7 +106,7 @@ Po restarcie drukarki:
 
 - Drukarka uruchamia się normalnie.
 - Bazowa wersja firmware to `02.02.00.03`, a SSH jest dostępne.
-- CC2 Control zgłasza wersję **1.2.47** – otwórz `http://PRINTER-IP:8081`.
+- CC2 Control zgłasza wersję **1.2.47** (wersja zawarta w pakiecie Combo) – otwórz `http://PRINTER-IP:8081`. Następnie zainstaluj najnowszą aktualizację panelu **CC2 Control 1.2.48** przez dzwonek w **Ustawienia → Aktualizacje**.
 - Telemetria na żywo, temperatury, sieć, kalibracja i Canvas (jeśli podłączony) działają.
 - Twoje zapisane ustawienia i dane są nadal obecne.
 
@@ -118,7 +118,7 @@ Nie drukuj, nie podgrzewaj i nie ponawiaj próby. Zachowaj komunikaty i raporty 
 
 - Przywracanie ustawień fabrycznych nie jest potrzebne.
 - Zwykła instalacja Community 4.5 wymaga tylko dysku USB: bez FEL, bez XFEL i bez CC2 Assist.
-- Opcjonalny zestaw **półoryginalnego wyświetlacza** (tylko klasyczna CC2) instaluje się z komputera **po** uruchomieniu Combo: użyj pasującego zestawu Rev2 `CC2-SemiOriginal-Display-4.5-Stable-Rev2-1.2.47.zip`, rozpakuj go, przeczytaj `README-FIRST.txt`, uruchom `Check.cmd`, a następnie `Install.cmd` tylko wtedy, gdy test przejdzie; `Restore.cmd` przywraca wygląd społeczności. Instalator sprawdza oprogramowanie drukarki i build Controlu, a także grafikę.
+- Opcjonalny zestaw **półoryginalnego wyświetlacza** (tylko klasyczna CC2) instaluje się z komputera **po** uruchomieniu Combo i aktualizacji CC2 Control do 1.2.48: użyj pasującego zestawu `CC2-SemiOriginal-Display-4.5-Rev2-1.2.47-1.2.48.zip`, rozpakuj go, przeczytaj `README-FIRST.txt`, uruchom `Check.cmd`, a następnie `Install.cmd` tylko wtedy, gdy test przejdzie; `Restore.cmd` przywraca wygląd społeczności. Instalator sprawdza oprogramowanie drukarki i build Controlu, a także grafikę.
 - **Canvas:** zwykła aktualizacja do Community 4.5 nie wymaga przywracania Canvas. **Przed ponowną instalacją firmware drukarki ELEGOO przywróć oryginalny firmware Canvas, jeśli go modyfikowałeś** – samo wyłączenie RFID nie wystarczy. W Control otwórz **Settings → Integrations → Canvas firmware** i zakończ przywracanie.
 - **Clean C2.1 z SSH** to osobny opcjonalny obraz społeczności, który przywraca interfejs i usługi ELEGOO przez **Offline Update**, zachowując SSH. Istnieje wydanie dla **klasycznej CC2** oraz osobne wydanie dla **CC2L (ST7102)** – przetestowana ścieżka CC2L zaczyna się od wcześniejszej bazy firmware z oryginalnym firmware Canvas; przed użyciem z innej bazy poproś o potwierdzenie. CC2 Control będzie niedostępny, a dane użytkownika mogą pozostać na dysku. Najpierw przeczytaj dedykowany poradnik.
 - Weryfikacja: oba podpisane obrazy zostały odczytane na komputerze; uruchomienie, RFID i lokalne przesyłanie przez ElegooSlicer zweryfikowano na klasycznej CC2, a uruchomienie potwierdzono na CC2L ST7102 z buildem Revision 2. Nowe pakiety CC2 Assist i wyświetlacza sprawdzono offline.
@@ -130,7 +130,7 @@ W przypadku aktualizacji z istniejącej instalacji społeczności przed kontynuo
 ## Co dalej?
 
 - [Co nowego w Community 4.5](/pl/whats-new-4-5/) – nowości Revision 2 i Stable Edition oraz Appearance studio, Simple Screw Tilt, ulepszenia druku, kamery i kalibracji.
-- [Aktualizacja firmware](/pl/updating-firmware/) – procedura aktualizacji, aktualizacje panelu CC2 Control, opcjonalny zestaw wyświetlacza, CC2 Assist 7.5.0 Rev2 i Clean C2.1.
+- [Aktualizacja firmware](/pl/updating-firmware/) – procedura aktualizacji, aktualizacja panelu CC2 Control 1.2.48, opcjonalny zestaw wyświetlacza, CC2 Assist 7.5.0 i Clean C2.1.
 - [CC2 Assist](/pl/cc2-assist/) – kopie zapasowe, czyszczenie i odzyskiwanie w Windows.
 
 ## Oficjalne źródła

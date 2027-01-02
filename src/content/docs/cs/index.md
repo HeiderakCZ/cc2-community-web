@@ -94,7 +94,7 @@ hero:
     <p>Místní webové rozhraní tiskárny, otevřené v libovolném prohlížeči na <code>http://PRINTER-IP:8081</code> – dashboard, kamera, fronta tisku, kalibrace, filament a nastavení.</p>
     <ul>
       <li><strong>Panel-only updaty</strong> mění jen toto webové rozhraní – ne firmware, dotykový displej, firmware Canvasu ani uložené kalibrace.</li>
-      <li><strong>Nejnovější CC2 Control:</strong> 1.2.47 – součástí Community 4.5 Stable Edition Revision 2</li>
+      <li><strong>Nejnovější CC2 Control:</strong> 1.2.48 – panel update pro Community 4.5 Stable Edition Revision 2</li>
       <li>Kompatibilní panel updaty hlásí zvonek aktualizací v CC2 Control</li>
     </ul>
     <p class="cc2-panel-links"><a href="/cs/updating-firmware/#2-cc2-control-updates">Jak fungují aktualizace CC2 Control →</a> <a href="/cs/whats-new-4-5/">Co je nového v 4.5 →</a></p>
@@ -104,9 +104,9 @@ hero:
 ## Nejnovější vydání
 
 - **Community Firmware 4.5 Stable Edition Revision 2** – nejnovější vydání pro modely Carbon; obsahuje **CC2 Control 1.2.47** na základu ELEGOO 02.02.00.03 se SSH. [Vydání na GitHubu ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47) · [Co je nového](/cs/whats-new-4-5/)
-- **CC2 Control 1.2.47** – nejnovější CC2 Control, součást balíčku Revision 2. Kompatibilní panel updaty hlásí zvonek aktualizací v CC2 Control.
+- **CC2 Control 1.2.48** – nejnovější panel update CC2 Control pro Community 4.5 Stable Edition Revision 2. Nainstalujte ho přes zvonek aktualizací v CC2 Control → **Nastavení → Aktualizace** (nebo ručně odpovídajícím souborem `.cc2update`). [Vydání na GitHubu ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.48-45SE)
 
-Všechny balíčky, kontrolní součty a poznámky k vydání najdete na [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Před instalací si vždy přečtěte poznámky k vydání a ověřte kompatibilitu. Volitelné doplňky – sada polopůvodního displeje, CC2 Assist 7.5.0 Rev2 a Clean C2.1 s SSH – jsou popsané na stránce [Aktualizace firmwaru](/cs/updating-firmware/).
+Všechny balíčky, kontrolní součty a poznámky k vydání najdete na [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Před instalací si vždy přečtěte poznámky k vydání a ověřte kompatibilitu. Volitelné doplňky – sada polopůvodního displeje, CC2 Assist 7.5.0 a Clean C2.1 s SSH – jsou popsané na stránce [Aktualizace firmwaru](/cs/updating-firmware/).
 
 ## Návody na jednom místě
 

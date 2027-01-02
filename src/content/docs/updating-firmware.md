@@ -1,9 +1,9 @@
 ---
 title: Updating firmware
-description: How to update CC2 Community Firmware to Community 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47), install compatible CC2 Control panel updates and use the optional extras.
+description: How to update CC2 Community Firmware to Community 4.5 Stable Edition Revision 2 and install the latest CC2 Control 1.2.48 panel update, plus the optional extras.
 ---
 
-This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest release is **Community 4.5 Stable Edition Revision 2** (ELEGOO `02.02.00.03` with SSH, includes CC2 Control 1.2.47).
+This guide explains how to update an existing CC2 Community Firmware installation on the **ELEGOO Centauri Carbon 2** and **Centauri Carbon 2 L**. The latest release is **Community 4.5 Stable Edition Revision 2** (ELEGOO `02.02.00.03` with SSH, includes CC2 Control 1.2.47). The latest CC2 Control is **1.2.48** – a panel-only update for Revision 2, installed from CC2 Control → **Settings → Updates**.
 
 There are two different types of updates:
 
@@ -70,26 +70,48 @@ Centauri 2 and Centauri 2 L **without** Carbon are excluded.
 
 Open `http://PRINTER-IP:8081` and check:
 
-- CC2 Control reports version **1.2.47**.
+- CC2 Control reports version **1.2.47** (the version included in the Combo).
 - Live telemetry, temperatures, network, calibration and Canvas (if attached) work.
 - If temperatures are missing, the Canvas keeps flashing or Control remains pending, do not print, heat or retry – keep the messages and reports.
 
-Normal Community 4.5 upgrades do not require a Canvas restore, and a normal firmware update does not require FEL or CC2 Assist. The CC2L keeps its ELEGOO display; the optional Revision 2 display kit is for classic CC2 only.
+Then install the latest **CC2 Control 1.2.48** panel update – see [CC2 Control updates](#2-cc2-control-updates).
+
+Normal Community 4.5 upgrades do not require a Canvas restore, and a normal firmware update does not require FEL or CC2 Assist. The CC2L keeps its ELEGOO display; the optional display kit is for classic CC2 only.
 
 ## 2. CC2 Control updates
 
-**CC2 Control 1.2.47 is included in Community 4.5 Stable Edition Revision 2** – no separate application update is needed after installing the Combo.
+**CC2 Control 1.2.48 is the latest panel update** for Community 4.5 Stable Edition Revision 2, which ships with CC2 Control 1.2.47. It updates only the web panel – the printer firmware, touchscreen, Canvas firmware and saved calibrations stay in place.
 
-CC2 Control includes an update catalogue and a bell that announces compatible Control updates for your printer model and firmware base. You decide when to download, verify and install them. Where a release offers an application-only package, it is installed without replacing the complete firmware:
+If you are still on an earlier Community Firmware base, install the **Community 4.5 Stable Edition Revision 2 Combo** first (USB Offline Update, section 1 above); the update bell then offers the 1.2.48 panel update. Private builds and same-version updates are excluded.
 
-1. Confirm that your printer runs a supported firmware installation.
-2. Download the signed `.cc2update` package and its SHA-256 checksum from the official release.
-3. Open CC2 Control → **Settings → Updates**.
-4. Upload the package or use the update notification.
-5. Follow the on-screen instructions and allow the update to finish.
+### Install from the bell (recommended)
+
+1. Confirm **Community 4.5 Stable Edition Revision 2** with its public **CC2 Control 1.2.47**. Save a recent backup. Wait until the printer is cool and idle, heater targets are zero, live video is paused and no Canvas, recovery or update operation is pending.
+2. Open **Settings → Updates** from the bell or choose **Check for updates**. Select **Download and verify**.
+3. Once verification succeeds and Control shows **1.2.48**, select **Install verified update** once. Leave the printer powered and follow Control's prompts. Reopen Control and check the version. If verification or installation fails, stop and save the message without sharing your access code.
+
+### Manual update
+
+Download the matching `.cc2update` file for your model, verify its SHA-256, then open **CC2 Control → Settings → Updates**, use the manual upload option to select the file and run **Verify local package** before installing. Enter the LAN code only in Control.
+
+| Printer | File | SHA-256 |
+| --- | --- | --- |
+| **Centauri Carbon 2** · classic | `CC2_Control_1.2.48_45SE_Panel_Update.cc2update` · [download](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Control-1.2.48-45SE/CC2_Control_1.2.48_45SE_Panel_Update.cc2update) | `7ea5cdb2206aeee35e0b33237ddb567871f453fd409e6c0662c9ad3fda4f18a2` |
+| **Centauri Carbon 2 L** · ST7102 | `CC2L_Control_1.2.48_45SE_Panel_Update.cc2update` · [download](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Control-1.2.48-45SE/CC2L_Control_1.2.48_45SE_Panel_Update.cc2update) | `2905d38ca8389724f0b14b3bc46b654671c291511509c520decdd0c3e5a03c34` |
+
+Release notes, checksums and source: [CC2 Control 1.2.48 · Panel Update](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.48-45SE).
+
+### What changed in CC2 Control 1.2.48
+
+- **Canvas** – Auto refill now shows an explicit **Off** when the printer reports it; missing data stays unreported. With **Match material only** enabled, Control waits up to 10 seconds for delayed slot data and explains skipped changes. It never retries an automatic load for the same runout.
+- **Chamber light** – open **Settings → Integrations** and look for the lightbulb. Enable the card to see the timer and print actions, then save. The timer keeps the idle time already counted if MQTT reports arrive late and local checks still confirm idle.
+- **Printer status** – if Control stays on **Initializing**, it can request a fresh MQTT status while the printer is in standby, even with the browser closed. This cannot clear an emergency stop or resume a print.
+- **Spoolman** – linked spools use the explicit starting weight of the individual spool before the filament default. An estimate no longer overwrites saved capacity.
+- **Prepare** – on the classic Community touchscreen, locked movement controls stay visible but dimmed during printing. They remain locked. The semi-original style and CC2L ST7102 graphics stay unchanged.
+- **Russian** – shorter text keeps all 2,423 translation keys within the existing size limit.
 
 :::caution[Compatibility warning]
-Application-only packages are tied to specific firmware bases. Always install the package intended for your exact firmware version and read its release notes before installing.
+Application-only packages are tied to specific firmware bases and printer models. Always install the package intended for your exact firmware version and model, and read its release notes before installing.
 :::
 
 :::caution[Do not interrupt]
@@ -100,17 +122,21 @@ Do not interrupt an update or power off the printer during installation.
 
 ### Semi-original display (classic CC2 only)
 
-An optional kit that keeps the Community controls in the familiar ELEGOO Home layout. Install it from a PC **after** the Combo works and first confirm that the Community display works on the Stable Edition. The installer checks the printer software and Control build as well as the graphics.
+An optional kit that keeps the Community controls in the familiar ELEGOO Home layout. Install it from a PC **after** the Combo works and CC2 Control has been updated to 1.2.48. First confirm that the Community display works on the Stable Edition. The installer checks the printer software and Control build as well as the graphics.
 
-- Extract the matching Revision 2 kit `CC2-SemiOriginal-Display-4.5-Stable-Rev2-1.2.47.zip` on the PC and read `README-FIRST.txt`; keep the folder and receipt for restoration.
+- Extract the matching kit `CC2-SemiOriginal-Display-4.5-Rev2-1.2.47-1.2.48.zip` on the PC and read `README-FIRST.txt`; keep the folder and receipt for restoration.
 - Run `Check.cmd` first. Use `Install.cmd` only after the check passes and you confirm the printer identity.
 - `Restore.cmd` from the same folder returns to the Community style. On STOP, keep the report and halt.
 
-[Semi-original display kit](https://github.com/Neme77/centauri-carbon-2-community/releases/download/V4.5-Stable-Rev2-1.2.47/CC2-SemiOriginal-Display-4.5-Stable-Rev2-1.2.47.zip) · SHA-256: `a2f6ce3c27b50c4a8ebfe4f1230c26a59e7f56d32be900638247329b64af5292`
+[Semi-original display kit](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Control-1.2.48-45SE/CC2-SemiOriginal-Display-4.5-Rev2-1.2.47-1.2.48.zip) · SHA-256: `6cf421dbaaebd40431e4be3467b474f45f3ab80d1a511ffd52a10960447c896d`
 
-### CC2 Assist 7.5.0 Rev2 (Windows, separate)
+:::note[Already using the original Revision 2 kit on 1.2.47?]
+Leave the semi-original style installed for the panel update. Keep the original kit folder, its `printer-stage.json` and the backup on the printer. To return to Community style after updating to 1.2.48, extract the new kit into a fresh folder, copy only `printer-stage.json` from the old kit into it and confirm the IP still belongs to the same printer. With the printer cool and idle, use **Restore.cmd only**. Never run Check or Install with the old receipt. Stop if the receipt or backup is missing.
+:::
 
-A separate maintenance tool for backups, archive cleanup, package and version checks and Canvas restore on Windows x64 (CC2 and CC2L). Use the **Rev2** build for the Revision 2 Combo with CC2 Control 1.2.47 – the executable still shows 7.5.0, so tell builds apart by checksum. Download `CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip` from the [CC2 Assist 7.5.0 Rev2 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.5.0-Rev2), verify the ZIP and the extracted executable, and keep reports private. See [CC2 Assist](/cc2-assist/).
+### CC2 Assist 7.5.0 (Windows, separate)
+
+A separate maintenance tool for backups, archive cleanup, package and version checks and Canvas restore on Windows x64 (CC2 and CC2L). The current build of **7.5.0** recognises the public Revision 2 versions 1.2.47 and 1.2.48; its updated profiles check the exact files for each version, including the Canvas recovery module. Download `CC2-Assist-V7.5.0-Rev2-1.2.47-1.2.48-Windows-x64.zip` from the [CC2 Assist 7.5.0 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.5.0-Rev2-1.2.48) – ZIP SHA-256 `9117f0cfca9ef5b33b34f16ea15a83f69d84509b4a344a38639335b75b16e4d5` – verify the ZIP, check the printer model and installed version before any maintenance operation, and keep reports private. You can install the 1.2.48 Panel Update without running Assist. See [CC2 Assist](/cc2-assist/).
 
 ### Clean C2.1 with SSH
 
@@ -127,15 +153,15 @@ Normal Community 4.5 upgrades **do not** require a Canvas restore. Neither the h
 
 **Before reinstalling ELEGOO printer firmware, restore the original Canvas firmware if you modified it.** Disabling RFID alone leaves the modified firmware in place. In Control open **Settings → Integrations → Canvas firmware**, select the original Canvas firmware restore, follow the indicated restarts and wait for verification. Complete the printer startup file restore when offered; avoid rewriting an already original Canvas. If confirmation is missing, the state is uncertain or `rfid_channel_fault=true` appears, stop and retain the journal and backups.
 
-CC2 Assist 7.5.0 Rev2 can check the Canvas state and guide you through the original `.44` restore together with CC2 Control – see [CC2 Assist](/cc2-assist/).
+CC2 Assist 7.5.0 can check the Canvas state and guide you through the original `.44` restore together with CC2 Control – see [CC2 Assist](/cc2-assist/).
 
 ## 4. Understanding the difference
 
 | Package | Purpose | Installation method |
 | --- | --- | --- |
 | Community 4.5 Stable Edition Revision 2 Combo | Complete firmware incl. CC2 Control 1.2.47 | USB Offline Update |
-| CC2 Control panel update (where offered) | Application-only update for a compatible firmware base | CC2 Control → Settings → Updates |
-| CC2 Assist 7.5.0 Rev2 | Windows maintenance, backup and Canvas restore tool | Runs on a PC |
+| CC2 Control 1.2.48 panel update | Application-only panel update for Revision 2 | CC2 Control → Settings → Updates (bell or manual `.cc2update`) |
+| CC2 Assist 7.5.0 | Windows maintenance, backup and Canvas restore tool (Control 1.2.47 and 1.2.48) | Runs on a PC |
 | Clean C2.1 with SSH | Return to ELEGOO interface with SSH (classic CC2 or CC2L image) | USB Offline Update |
 | Semi-original display | Optional display style (classic CC2 only) | PC kit: Check.cmd → Install.cmd |
 
@@ -159,6 +185,7 @@ Keep raw reports private: they can contain identity data, configuration and netw
 - [CC2 Community Firmware Repository](https://github.com/Neme77/centauri-carbon-2-community)
 - [All Firmware Releases](https://github.com/Neme77/centauri-carbon-2-community/releases)
 - [V4.5-Stable-Rev2-1.2.47 Release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47)
+- [CC2 Control 1.2.48 panel update](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.48-45SE)
 - [What's new in Community 4.5](/whats-new-4-5/)
 - [First installation](/first-installation/)
 

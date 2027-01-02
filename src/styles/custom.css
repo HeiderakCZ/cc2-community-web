@@ -66,25 +66,6 @@
   background-color: rgba(14, 170, 157, 0.08);
 }
 
-/* ---------- Lišta „Prototyp“ nahoře na každé stránce ---------- */
-.cc2-proto-banner {
-  padding: 0.45rem 1rem;
-  text-align: center;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: #102d2c;
-  color: #78e8d5;
-  border-bottom: 1px solid #1f4a46;
-}
-
-:root[data-theme='light'] .cc2-proto-banner {
-  background: #d9f3ef;
-  color: #0a5c56;
-  border-bottom-color: #b5e3dc;
-}
-
 /* ---------- Hlavička stránky s metadaty návodu ---------- */
 .cc2-meta {
   display: grid;

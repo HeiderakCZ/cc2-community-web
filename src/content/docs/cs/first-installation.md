@@ -1,11 +1,11 @@
 ---
 title: První instalace
-description: Jak nainstalovat CC2 Community Firmware 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47) na ELEGOO Centauri Carbon 2 nebo Centauri Carbon 2 L.
+description: Jak nainstalovat CC2 Community Firmware 4.5 Stable Edition Revision 2 (CC2 Control 1.2.47, nejnovější panel update 1.2.48) na ELEGOO Centauri Carbon 2 nebo Centauri Carbon 2 L.
 ---
 
 Tento návod vysvětluje, jak nainstalovat **CC2 Community Firmware 4.5 Stable Edition Revision 2** na **ELEGOO Centauri Carbon 2** nebo **Centauri Carbon 2 L** (displej ST7102).
 
-Sjednocený balíček Combo je založen na firmwaru ELEGOO **02.02.00.03** s **SSH** a obsahuje **CC2 Control 1.2.47**. Jedno stažení nese dva samostatně podepsané obrazy a aktualizátor vybere správný pro vaši tiskárnu: klasická CC2 dostane komunitní dotykový displej, CC2L si ponechává původní rozhraní ELEGOO.
+Sjednocený balíček Combo je založen na firmwaru ELEGOO **02.02.00.03** s **SSH** a obsahuje **CC2 Control 1.2.47**. Jedno stažení nese dva samostatně podepsané obrazy a aktualizátor vybere správný pro vaši tiskárnu: klasická CC2 dostane komunitní dotykový displej, CC2L si ponechává původní rozhraní ELEGOO. Po instalaci aktualizujte CC2 Control na nejnovější panel update **1.2.48** přes zvonek v CC2 Control → **Nastavení → Aktualizace**.
 
 <dl class="cc2-meta">
   <div><dt>Verze</dt><dd>Community 4.5 Stable Edition Rev2</dd></div>
@@ -106,7 +106,7 @@ Po restartu tiskárny:
 
 - Tiskárna se spustí normálně.
 - Základní verze firmwaru je `02.02.00.03` a SSH je dostupné.
-- CC2 Control hlásí verzi **1.2.47** – otevřete `http://PRINTER-IP:8081`.
+- CC2 Control hlásí verzi **1.2.47** (verze obsažená v balíčku Combo) – otevřete `http://PRINTER-IP:8081`. Poté nainstalujte nejnovější panel update **CC2 Control 1.2.48** přes zvonek v **Nastavení → Aktualizace**.
 - Živá telemetrie, teploty, síť, kalibrace a Canvas (pokud je připojen) fungují.
 - Vaše uložené nastavení a data jsou stále přítomny.
 
@@ -118,7 +118,7 @@ Vyhněte se tisku, zahřívání i opakování pokusu. Uchovejte zprávy a hlá�
 
 - Tovární reset není potřeba.
 - Běžná instalace Community 4.5 vyžaduje jen USB disk: žádný FEL, žádný XFEL ani CC2 Assist.
-- Volitelná sada **polopůvodního displeje** (pouze klasická CC2) se instaluje z PC **poté**, co Combo funguje: použijte odpovídající sadu Rev2 `CC2-SemiOriginal-Display-4.5-Stable-Rev2-1.2.47.zip`, rozbalte ji, přečtěte si `README-FIRST.txt`, spusťte `Check.cmd` a poté `Install.cmd` jen tehdy, pokud kontrola projde; `Restore.cmd` vrátí komunitní vzhled. Instalátor kontroluje software tiskárny a build Controlu stejně jako grafiku.
+- Volitelná sada **polopůvodního displeje** (pouze klasická CC2) se instaluje z PC **poté**, co Combo funguje a CC2 Control je aktualizován na 1.2.48: použijte odpovídající sadu `CC2-SemiOriginal-Display-4.5-Rev2-1.2.47-1.2.48.zip`, rozbalte ji, přečtěte si `README-FIRST.txt`, spusťte `Check.cmd` a poté `Install.cmd` jen tehdy, pokud kontrola projde; `Restore.cmd` vrátí komunitní vzhled. Instalátor kontroluje software tiskárny a build Controlu stejně jako grafiku.
 - **Canvas:** běžná aktualizace na Community 4.5 nevyžaduje obnovu Canvas. **Před přeinstalováním firmwaru tiskárny ELEGOO obnovte původní firmware Canvas, pokud jste jej upravovali** – samotné vypnutí RFID nestačí. V Control otevřete **Nastavení → Integrace → Firmware Canvas** a obnovu dokončete.
 - **Clean C2.1 se SSH** je samostatný volitelný komunitní obraz, který vrátí tiskárnu k rozhraní a službám ELEGOO přes **Offline Update** se zachovaným SSH. Existuje vydání pro **klasickou CC2** a samostatné vydání pro **CC2L (ST7102)** – testovaná cesta pro CC2L vychází z dřívějšího základu firmwaru s původním firmwarem Canvasu; před použitím z jiného základu si vyžádejte potvrzení. CC2 Control nebude dostupný a uživatelská data mohou zůstat na disku. Nejprve si přečtěte příslušný návod.
 - Ověření: oba podepsané obrazy byly přečteny na PC; spuštění, RFID a místní nahrávání přes ElegooSlicer byly ověřeny na klasické CC2 a spuštění bylo potvrzeno na CC2L ST7102 s buildem Revision 2. Nové balíčky CC2 Assist a displeje byly zkontrolovány offline.
@@ -130,7 +130,7 @@ Pro upgrady ze stávající komunitní instalace si před pokračováním přeč
 ## Co dál?
 
 - [Co je nového v Community 4.5](/cs/whats-new-4-5/) – novinky Revision 2 a Stable Edition, plus Appearance studio, Simple Screw Tilt, vylepšení tisku, kamery a kalibrace.
-- [Aktualizace firmwaru](/cs/updating-firmware/) – postup aktualizace, panel updaty CC2 Control, volitelná sada displeje, CC2 Assist 7.5.0 Rev2 a Clean C2.1.
+- [Aktualizace firmwaru](/cs/updating-firmware/) – postup aktualizace, panel update CC2 Control 1.2.48, volitelná sada displeje, CC2 Assist 7.5.0 a Clean C2.1.
 - [CC2 Assist](/cs/cc2-assist/) – zálohy, úklid a obnova ve Windows.
 
 ## Oficiální zdroje

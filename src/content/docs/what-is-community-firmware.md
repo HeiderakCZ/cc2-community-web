@@ -8,7 +8,7 @@ description: An introduction to CC2 Community Firmware for the ELEGOO Centauri C
 The project is maintained by **Neme77** with contributions and testing from the community. It is not affiliated with ELEGOO. Rather than replacing the entire printer software stack, it builds on the original ELEGOO software platform, adds community-developed components and keeps important original printer services and functionality.
 
 :::note[Current release]
-**Community 4.5 Stable Edition Revision 2** includes **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH. It is delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). See [What's new in Community 4.5](/whats-new-4-5/).
+**Community 4.5 Stable Edition Revision 2** includes **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH. It is delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). The latest **CC2 Control 1.2.48** is a panel update for this release – see [What's new in Community 4.5](/whats-new-4-5/).
 :::
 
 ## Community Firmware vs CC2 Control
@@ -62,7 +62,7 @@ All downloads are published on [GitHub Releases](https://github.com/Neme77/centa
 
 - **New to Community Firmware?** Follow [First installation](/first-installation/) to install Community 4.5 Stable Edition Revision 2.
 - **Already running Community Firmware?** Follow [Updating firmware](/updating-firmware/), which checks your model and upgrade path first.
-- **Only want a newer web interface?** Where offered, a signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates**. It changes only the web panel and must match your installed Community Firmware version. **CC2 Control 1.2.47 is already included in the Revision 2 Combo**, so no separate panel update is needed after installing it; compatible future panel updates are announced by the update bell in CC2 Control.
+- **Only want a newer web interface?** A signed CC2 Control panel update (`.cc2update`) is installed from CC2 Control → **Settings → Updates** (or from the update bell) and changes only the web panel. **CC2 Control 1.2.48 is the latest panel update** for Community 4.5 Stable Edition Revision 2, which ships with CC2 Control 1.2.47; compatible panel updates are announced by the update bell in CC2 Control.
 
 :::note[Latest release]
 Community 4.5 Stable Edition Revision 2 is the latest Community Firmware release. Read the release notes and [What's new in Community 4.5](/whats-new-4-5/) before installing. Optional extras such as the semi-original display kit are only for the classic CC2.

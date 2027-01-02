@@ -5,7 +5,7 @@ description: How to install CC2 Community Firmware 4.5 Stable Edition Revision 2
 
 This guide explains how to install **CC2 Community Firmware 4.5 Stable Edition Revision 2** on the **ELEGOO Centauri Carbon 2** or **Centauri Carbon 2 L** (ST7102 display).
 
-The unified Combo package is based on ELEGOO firmware **02.02.00.03** with **SSH** and includes **CC2 Control 1.2.47**. One download carries two individually signed images and the updater selects the right one for your printer: the classic CC2 gets the Community touchscreen, the CC2L keeps the original ELEGOO interface.
+The unified Combo package is based on ELEGOO firmware **02.02.00.03** with **SSH** and includes **CC2 Control 1.2.47**. One download carries two individually signed images and the updater selects the right one for your printer: the classic CC2 gets the Community touchscreen, the CC2L keeps the original ELEGOO interface. After the install, update CC2 Control to the latest **1.2.48** panel update from the bell in CC2 Control → **Settings → Updates**.
 
 <dl class="cc2-meta">
   <div><dt>Version</dt><dd>Community 4.5 Stable Edition Rev2</dd></div>
@@ -106,7 +106,7 @@ After the printer has restarted:
 
 - The printer starts normally.
 - The firmware base version is `02.02.00.03` and SSH is available.
-- CC2 Control reports version **1.2.47** – open `http://PRINTER-IP:8081`.
+- CC2 Control reports version **1.2.47** (the version included in the Combo) – open `http://PRINTER-IP:8081`. Then install the latest **CC2 Control 1.2.48** panel update from the bell in **Settings → Updates**.
 - Live telemetry, temperatures, network, calibration and Canvas (if attached) work.
 - Your saved settings and data are still present.
 
@@ -118,7 +118,7 @@ Avoid printing, heating or retrying. Keep the messages and reports and ask for h
 
 - A factory reset is not required.
 - A normal Community 4.5 installation needs only the USB drive: no FEL, no XFEL and no CC2 Assist.
-- The optional **semi-original display** kit (classic CC2 only) is installed from a PC **after** the Combo works: use the matching Rev2 kit `CC2-SemiOriginal-Display-4.5-Stable-Rev2-1.2.47.zip`, extract it, read `README-FIRST.txt`, run `Check.cmd`, then `Install.cmd` only if the check passes; `Restore.cmd` returns to the Community style. The installer checks the printer software and Control build as well as the graphics.
+- The optional **semi-original display** kit (classic CC2 only) is installed from a PC **after** the Combo works and CC2 Control has been updated: use the matching kit `CC2-SemiOriginal-Display-4.5-Rev2-1.2.47-1.2.48.zip`, extract it, read `README-FIRST.txt`, run `Check.cmd`, then `Install.cmd` only if the check passes; `Restore.cmd` returns to the Community style. The installer checks the printer software and Control build as well as the graphics.
 - **Canvas:** a normal Community 4.5 upgrade does not require a Canvas restore. **Before reinstalling ELEGOO printer firmware, restore the original Canvas firmware if you modified it** – disabling RFID alone is not enough. Open **Settings → Integrations → Canvas firmware** in Control and complete the restore.
 - **Clean C2.1 with SSH** is a separate optional Community image that returns the printer to the ELEGOO interface and services via **Offline Update**, keeping SSH. There is a release for **classic CC2** and a separate release for **CC2L (ST7102)** – the tested CC2L path starts from an earlier firmware base with the original Canvas firmware; ask for confirmation before using it from a different base. CC2 Control will be unavailable and user data may remain on disk. Read the dedicated guide first.
 - Validation: both signed images were read back on a PC; startup, RFID and local ElegooSlicer uploads were verified on classic CC2 and startup was confirmed on CC2L ST7102 with the Revision 2 build. The new CC2 Assist and display packages were checked offline.
@@ -130,7 +130,7 @@ For upgrades from an existing Community installation, consult the [Updating firm
 ## What's next?
 
 - [What's new in Community 4.5](../whats-new-4-5/) – Revision 2 and Stable Edition news, plus Appearance studio, Simple Screw Tilt, printing, camera and calibration improvements.
-- [Updating firmware](../updating-firmware/) – update procedure, CC2 Control panel updates, optional display kit, CC2 Assist 7.5.0 Rev2 and Clean C2.1.
+- [Updating firmware](../updating-firmware/) – update procedure, CC2 Control 1.2.48 panel update, optional display kit, CC2 Assist 7.5.0 and Clean C2.1.
 - [CC2 Assist](../cc2-assist/) – backups, cleanup and recovery on Windows.
 
 ## Official resources

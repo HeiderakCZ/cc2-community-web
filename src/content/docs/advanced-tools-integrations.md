@@ -315,6 +315,11 @@ Printing, paused printing, other machine states or stale telemetry restart the w
 - **Automatic chamber light** (optional) – turn it on at print start, choose what happens after a successful print and set an idle timeout. Turning the light back on manually while idle starts a full new countdown.
 - **Faster responses** – the start page and translations are delivered compressed; motion retries and job state after a lost MQTT reply are improved.
 
+### New in CC2 Control 1.2.48
+
+- **Chamber light** – open **Settings → Integrations** and look for the lightbulb. Enable the card to see the timer and print actions, then save. The timer keeps the idle time already counted if MQTT reports arrive late and local checks still confirm idle.
+- **Printer status** – if Control stays on **Initializing**, it can request a fresh MQTT status while the printer is in standby, even with the browser closed. This cannot clear an emergency stop or resume a print.
+
 See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related

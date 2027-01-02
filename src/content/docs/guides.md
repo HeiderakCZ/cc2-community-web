@@ -42,5 +42,5 @@ New to the project? Read [What is Community Firmware?](/what-is-community-firmwa
 - [CC2 Assist](/cc2-assist/) – Windows tool for package checks, backups, archive cleanup and Canvas restore.
 - [When something goes wrong](/troubleshooting/) – safe first steps for common issues.
 - [FAQ](/faq/) – quick answers about firmware, CC2 Control, printing, filament and calibration.
-- [What's new in Community 4.5](/whats-new-4-5/) – highlights of Community 4.5 Stable Edition Revision 2 and CC2 Control 1.2.47.
+- [What's new in Community 4.5](/whats-new-4-5/) – highlights of Community 4.5 Stable Edition Revision 2 and CC2 Control 1.2.48.
 - [Updating firmware](/updating-firmware/) – firmware updates and CC2 Control panel updates.

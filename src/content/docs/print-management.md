@@ -246,6 +246,10 @@ If the camera stream freezes, use the documented camera diagnostic procedure bef
 - **OctoEverywhere** – opens CC2 Control through **Connect**; see [Advanced tools & integrations](/advanced-tools-integrations/) for the required `frontend_port = 8081` setting.
 - **Remember LAN code** – saves the verified LAN code in the browser.
 
+### New in CC2 Control 1.2.48
+
+- **Prepare** – on the classic Community touchscreen, locked movement controls stay visible but dimmed during printing. They remain locked. The semi-original style and CC2L ST7102 graphics stay unchanged.
+
 See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related documentation

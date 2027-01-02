@@ -23,7 +23,7 @@ It builds on the original ELEGOO software platform rather than replacing the ent
 
 ### Which Community Firmware release should I install?
 
-The latest release is **Community 4.5 Stable Edition Revision 2** with **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH, delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). It is a full firmware package installed from a USB drive through Offline Update – see [First installation](/first-installation/).
+The latest release is **Community 4.5 Stable Edition Revision 2** with **CC2 Control 1.2.47** on ELEGOO base `02.02.00.03` with SSH, delivered as one unified Combo for the classic CC2 and the CC2L (ST7102). It is a full firmware package installed from a USB drive through Offline Update – see [First installation](/first-installation/). The latest **CC2 Control 1.2.48** is a panel-only update for Revision 2 – see below.
 
 ### Is firmware installation the same as a CC2 Control update?
 
@@ -38,16 +38,20 @@ Always use the package and instructions intended for your current installation.
 
 No. Update packages have specific compatibility requirements.
 
-The latest release is **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47). The full Combo can be installed directly over a compatible Community Firmware installation on either model; check the release notes and update guide for your base, especially if it is modified or unidentified.
+The latest firmware release is **Community 4.5 Stable Edition Revision 2** (includes CC2 Control 1.2.47). The full Combo can be installed directly over a compatible Community Firmware installation on either model; check the release notes and update guide for your base, especially if it is modified or unidentified.
 
-Panel-only CC2 Control updates are tied to specific firmware bases, and the update bell in CC2 Control only offers packages compatible with your printer model and firmware base. Always check the release notes and update guide before installing.
+Panel-only CC2 Control updates are tied to specific firmware bases, and the update bell in CC2 Control only offers packages compatible with your printer model and firmware base. The latest **CC2 Control 1.2.48** panel update is for Community 4.5 Stable Edition Revision 2 with its public CC2 Control 1.2.47. Always check the release notes and update guide before installing.
 
 - [Community Firmware releases](https://github.com/Neme77/centauri-carbon-2-community/releases)
 - [Managed updates guide](https://github.com/Neme77/centauri-carbon-2-community/blob/main/docs/MANAGED_UPDATES.md)
 
 ### Do I need to reinstall the complete firmware to update CC2 Control?
 
-Not necessarily. Where a release offers a signed panel-only CC2 Control update (`.cc2update`) for your firmware base, it is installed from CC2 Control → Settings → Updates without replacing the complete firmware – the update bell in CC2 Control announces compatible releases. The latest CC2 Control (1.2.47) is included in Community 4.5 Stable Edition Revision 2, so no separate update is needed after installing that Combo. Follow the dedicated update instructions and the package compatibility notes.
+Not necessarily. A signed panel-only CC2 Control update (`.cc2update`) is installed from CC2 Control → Settings → Updates without replacing the complete firmware – the update bell in CC2 Control announces compatible releases. The latest **CC2 Control 1.2.48** is exactly that: a panel-only update for Community 4.5 Stable Edition Revision 2, which ships with CC2 Control 1.2.47. Follow the dedicated update instructions and the package compatibility notes.
+
+### How do I install CC2 Control 1.2.48?
+
+On Community 4.5 Stable Edition Revision 2 with its public CC2 Control 1.2.47, open the bell in CC2 Control or **Settings → Updates**, choose **Download and verify**, then select **Install verified update** once Control shows 1.2.48. You can also download the matching `.cc2update` file for classic CC2 or CC2L from the release page and use **Verify local package**. The update changes only the web panel. Step-by-step guide: [Updating firmware](/updating-firmware/#2-cc2-control-updates).
 
 ## CC2 Control & network access
 

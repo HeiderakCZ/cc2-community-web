@@ -116,11 +116,7 @@ export default defineConfig({
         },
       ],
       customCss: ['./src/styles/custom.css'],
-      components: {
-        Banner: './src/components/Banner.astro',
-      },
       head: [
-        { tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' } },
         { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
         { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: true } },
         {

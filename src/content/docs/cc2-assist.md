@@ -1,13 +1,13 @@
 ---
 title: "CC2 Assist: backup, cleanup and Canvas restore"
-description: CC2 Assist 7.5.0 Rev2 for Windows x64 – backups, archive cleanup, package and version checks and Canvas restore for the Centauri Carbon 2 and CC2L.
+description: CC2 Assist 7.5.0 for Windows x64 – backups, archive cleanup, package and version checks and Canvas restore for the Centauri Carbon 2 and CC2L (Revision 2, Control 1.2.47 and 1.2.48).
 ---
 
-[CC2 Assist 7.5.0 Rev2 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.5.0-Rev2) · [Download CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2/CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip) · [ZIP checksum](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2/CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip.sha256.txt)
+[CC2 Assist 7.5.0 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Assist-7.5.0-Rev2-1.2.48) · [Download CC2-Assist-V7.5.0-Rev2-1.2.47-1.2.48-Windows-x64.zip](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2-1.2.48/CC2-Assist-V7.5.0-Rev2-1.2.47-1.2.48-Windows-x64.zip) · [ZIP checksum](https://github.com/Neme77/centauri-carbon-2-community/releases/download/CC2-Assist-7.5.0-Rev2-1.2.48/CC2-Assist-V7.5.0-Rev2-1.2.47-1.2.48-Windows-x64.zip.sha256.txt)
 
-Windows x64 · CC2 and CC2L (ST7102) · for **Community 4.5 Stable Edition Revision 2** (CC2 Control 1.2.47).
+Windows x64 · CC2 and CC2L (ST7102) · for **Community 4.5 Stable Edition Revision 2** (Control 1.2.47 and 1.2.48).
 
-CC2 Assist is a separate maintenance tool – not printer firmware. Use the **Rev2** build with the Revision 2 Combo: the executable still shows **7.5.0**, so tell builds apart by checksum. The release checks network, startup and Canvas files on both models; check the detected model, firmware and Control version before proceeding.
+CC2 Assist is a separate maintenance tool – not printer firmware. This build of **7.5.0** recognises the public Revision 2 versions **1.2.47 and 1.2.48**; its updated profiles check the exact files for each version, including the Canvas recovery module. Check the detected model, firmware and Control version before proceeding. You can install the 1.2.48 Panel Update without running Assist.
 
 :::note[Normal firmware updates do not need CC2 Assist]
 CC2 Assist is not needed for a normal update. Install or update Community Firmware from the printer touchscreen with Offline Update, as described in [Updating firmware](/updating-firmware/).
@@ -16,11 +16,10 @@ CC2 Assist is not needed for a normal update. Install or update Community Firmwa
 **Verify before running (SHA-256):**
 
 ```text
-c4ac0adfe91b5f21dfe1e56b6ce3bace8da7fe545da945bc6dae044e2e072778  CC2-Assist-V7.5.0-Rev2-1.2.47-Windows-x64.zip
-de6a022a59763666f5d962d4bde5b8dbd1ab58cf5c5164d1113be91e61c527ad  CC2-Assist-V7.5.0.exe
+9117f0cfca9ef5b33b34f16ea15a83f69d84509b4a344a38639335b75b16e4d5  CC2-Assist-V7.5.0-Rev2-1.2.47-1.2.48-Windows-x64.zip
 ```
 
-Verify the ZIP checksum, extract it into a fresh folder and read `READ-FIRST-IT-EN.txt`. Check the extracted executable against its checksum. Select the physical printer model and a private backup folder for that printer. Stop if the SSH host key changes.
+Verify the ZIP checksum, extract it into a fresh folder, read `READ-FIRST-IT-EN.txt` and follow the included guide. Keep your backups and previous receipts. Select the physical printer model and a private backup folder for that printer. Stop if the profile or a checksum does not match, or if the SSH host key changes.
 
 ## What CC2 Assist can do
 
@@ -32,7 +31,7 @@ Verify the ZIP checksum, extract it into a fresh folder and read `READ-FIRST-IT-
 | Restore the original Canvas firmware | **Canvas → Check Canvas**, then follow the phases below. |
 | Install or update firmware | Not CC2 Assist – use [Offline Update](/updating-firmware/) from a USB drive. |
 
-SSH operations on the Stable Edition require the matching full Combo: CC2 Assist 7.5.0 Rev2 is built for Community 4.5 Stable Edition Revision 2 with CC2 Control 1.2.47. A panel update alone leaves the underlying firmware unchanged.
+SSH operations on the Stable Edition require the matching full Combo: CC2 Assist 7.5.0 is built for Community 4.5 Stable Edition Revision 2 (Control 1.2.47 and 1.2.48). A panel update alone leaves the underlying firmware unchanged. An optional classic touchscreen style uses the separate display kit and instructions from the [CC2 Control 1.2.48 release](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.48-45SE).
 
 ## Back up and clean old archives
 
@@ -42,7 +41,7 @@ SSH operations on the Stable Edition require the matching full Combo: CC2 Assist
 4. Only if you want to delete all eligible items, choose **Clean backed-up archives** on CC2 or **Clean saved** on CC2L in the same session and confirm.
 5. Keep the PC backup. Wait for `REVIEWED_ARCHIVES_CLEANUP_COMPLETE`. If the button stays disabled or you see STOP, HOLD or an error, keep the report and stop. Never retry a cleanup with an uncertain outcome.
 
-## Restore the original Canvas firmware on Stable 1.2.47 Rev2
+## Restore the original Canvas firmware on Community 4.5 Stable Edition Revision 2
 
 Keep CC2 Control running on the printer and the panel available for confirmations and reconciliation. On **classic CC2** open **SSH & backup**; on **CC2L** open **Plates · CC2L**. Set up the connection and the PC folder. Confirm the printer is idle with no RFID operation or update in progress.
 

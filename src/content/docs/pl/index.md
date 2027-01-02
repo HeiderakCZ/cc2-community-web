@@ -94,7 +94,7 @@ hero:
     <p>Lokalny interfejs sieciowy drukarki, otwierany w dowolnej przeglądarce pod adresem <code>http://PRINTER-IP:8081</code> – panel, kamera, kolejka druku, kalibracja, filament i ustawienia.</p>
     <ul>
       <li><strong>Aktualizacje panelu (panel-only)</strong> zmieniają tylko ten interfejs sieciowy – nie firmware, ekran dotykowy, firmware Canvas ani zapisane kalibracje.</li>
-      <li><strong>Najnowszy CC2 Control:</strong> 1.2.47 – część Community 4.5 Stable Edition Revision 2</li>
+      <li><strong>Najnowszy CC2 Control:</strong> 1.2.48 – aktualizacja panelu dla Community 4.5 Stable Edition Revision 2</li>
       <li>Zgodne aktualizacje panelu są ogłaszane przez dzwonek aktualizacji w CC2 Control</li>
     </ul>
     <p class="cc2-panel-links"><a href="/pl/updating-firmware/#2-cc2-control-updates">Jak działają aktualizacje CC2 Control →</a> <a href="/pl/whats-new-4-5/">Co nowego w 4.5 →</a></p>
@@ -104,9 +104,9 @@ hero:
 ## Najnowsze wydania
 
 - **Community Firmware 4.5 Stable Edition Revision 2** – najnowsze wydanie dla modeli Carbon; zawiera **CC2 Control 1.2.47** na bazie ELEGOO 02.02.00.03 z SSH. [Wydanie na GitHubie ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/V4.5-Stable-Rev2-1.2.47) · [Co nowego](/pl/whats-new-4-5/)
-- **CC2 Control 1.2.47** – najnowszy CC2 Control, część pakietu Revision 2. Zgodne aktualizacje panelu są ogłaszane przez dzwonek aktualizacji w CC2 Control.
+- **CC2 Control 1.2.48** – najnowsza aktualizacja panelu CC2 Control dla Community 4.5 Stable Edition Revision 2. Zainstaluj ją przez dzwonek aktualizacji w CC2 Control → **Ustawienia → Aktualizacje** (lub ręcznie odpowiednim plikiem `.cc2update`). [Wydanie na GitHubie ↗](https://github.com/Neme77/centauri-carbon-2-community/releases/tag/CC2-Control-1.2.48-45SE)
 
-Wszystkie pakiety, sumy kontrolne i informacje o wydaniach znajdziesz na [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Przed instalacją zawsze przeczytaj informacje o wydaniu i sprawdź zgodność. Opcjonalne dodatki – zestaw półoryginalnego wyświetlacza, CC2 Assist 7.5.0 Rev2 i Clean C2.1 z SSH – opisuje strona [Aktualizacja firmware](/pl/updating-firmware/).
+Wszystkie pakiety, sumy kontrolne i informacje o wydaniach znajdziesz na [GitHub Releases](https://github.com/Neme77/centauri-carbon-2-community/releases). Przed instalacją zawsze przeczytaj informacje o wydaniu i sprawdź zgodność. Opcjonalne dodatki – zestaw półoryginalnego wyświetlacza, CC2 Assist 7.5.0 i Clean C2.1 z SSH – opisuje strona [Aktualizacja firmware](/pl/updating-firmware/).
 
 ## Poradniki w jednym miejscu
 

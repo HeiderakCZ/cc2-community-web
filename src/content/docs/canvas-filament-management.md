@@ -236,6 +236,12 @@ This local inventory is separate from an external Spoolman database.
 - **Canvas RFID reconciliation** – after a firmware migration, Control checks older profiles. If a restore stays in phase 9, keep the journal and original `.44` backup and archive the marker only when Control verifies the migration and asks for confirmation.
 - **Canvas restore with CC2 Assist** – **Canvas → Check Canvas** checks the model, session, journal and original backup before any transfer; the original `.44` Canvas firmware restore is a separate confirmed step guided jointly by CC2 Assist and CC2 Control. See [CC2 Assist](/cc2-assist/).
 
+### New in CC2 Control 1.2.48
+
+- **Auto refill** – shows an explicit **Off** when the printer reports it; missing data stays unreported.
+- **Match material only** – with this enabled, Control waits up to 10 seconds for delayed slot data and explains skipped changes. It never retries an automatic load for the same runout.
+- **Spoolman** – linked spools use the explicit starting weight of the individual spool before the filament default; an estimate no longer overwrites saved capacity.
+
 See [What's new in Community 4.5](/whats-new-4-5/) for the full release overview.
 
 ## Related
